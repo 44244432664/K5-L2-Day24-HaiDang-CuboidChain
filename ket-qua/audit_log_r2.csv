@@ -1,0 +1,75 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f01,6579,Car,2A202603050,2A202603171,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (3.57x1.59x1.49->3.57x1.60x1.49),co
+2,L1,s01f01,6584,Cyclist,2A202603050,2A202603171,2,E7,chinh,co,T,K1 căn khít tâm cụm 437 điểm LiDAR (dịch 1.31 m),khong
+2,L1,s01f01,7499,Cyclist,2A202603050,2A202603171,2,E7,chinh,co,T,K1 căn khít tâm cụm 61 điểm LiDAR (dịch 0.73 m),khong
+2,L1,s01f01,7499,Cyclist,2A202603050,2A202603171,2,E8,nhe,co,T,K1 bật occluded: bị che 100% góc nhìn bởi #6573(Car),co
+2,L1,s03f33,6672,Car,2A202603050,2A202603171,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.61->-1.10, gap=+0.49 m)",co
+2,L1,s04f23,7501,Cyclist,2A202603050,2A202603171,2,E7,chinh,co,T,K1 căn khít tâm cụm 26 điểm LiDAR (dịch 0.79 m),khong
+2,L1,s04f23,7501,Cyclist,2A202603050,2A202603171,2,E8,nhe,co,T,K1 bật occluded: bị che 58% góc nhìn bởi #7502(Cyclist),co
+2,L1,s04f23,7502,Cyclist,2A202603050,2A202603171,2,E7,chinh,co,T,K1 căn khít tâm cụm 53 điểm LiDAR (dịch 0.52 m),khong
+2,L1,s04f23,7503,Cyclist,2A202603050,2A202603171,2,E7,chinh,co,T,K1 căn khít tâm cụm 115 điểm LiDAR (dịch 0.35 m),khong
+2,L1,s05f19,6752,Car,2A202603050,2A202603171,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.58->-0.91, gap=+0.33 m)",co
+2,L1,s01f01,6579,Car,2A202603050,2A202603166,3,E7,chinh,co,K1,"K2 căn tâm theo cụm hai đầu rõ (dịch u=+0.59 m, v=+0.00 m)",co
+2,L1,s01f01,7469,Pedestrian,2A202603050,2A202603166,3,E7,chinh,co,PL,K2 thu gọn hộp tránh chồng lấn BEV >0.12 (0.56x0.76->0.51x0.76),co
+2,L1,s01f01,7470,Pedestrian,2A202603050,2A202603166,3,E7,chinh,co,PL,K2 thu gọn hộp tránh chồng lấn BEV >0.12 (0.65x0.71->0.56x0.71),co
+2,L1,s04f23,7477,Cyclist,2A202603050,2A202603166,3,E7,chinh,co,PL,K2 thu gọn hộp tránh chồng lấn BEV >0.12 (1.93x0.94->1.80x0.92),co
+2,L2,s01f10,6773,Pedestrian,2A202603166,2A202603190,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.56->-0.87, gap=+0.32 m)",co
+2,L2,s01f10,6778,Car,2A202603166,2A202603190,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-1.40->-1.10, gap=-0.30 m)",co
+2,L2,s01f10,6784,Car,2A202603166,2A202603190,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (3.33x1.60x1.56->3.40x1.60x1.56),co
+2,L2,s01f10,6784,Car,2A202603166,2A202603190,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.63->-0.98, gap=+0.35 m)",co
+2,L2,s01f10,6785,Cyclist,2A202603166,2A202603190,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (1.73x0.46x1.62->1.73x0.50x1.62),co
+2,L2,s01f10,6791,Car,2A202603166,2A202603190,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.57->-1.02, gap=+0.45 m)",co
+2,L2,s02f01,6801,Car,2A202603166,2A202603190,2,E8,nhe,co,PL,K1 bật occluded: bị che 100% góc nhìn bởi #6812(Bus),co
+2,L2,s02f01,6804,Car,2A202603166,2A202603190,2,E8,nhe,co,PL,K1 bật occluded: bị che 100% góc nhìn bởi #6812(Bus),co
+2,L2,s02f01,6806,Car,2A202603166,2A202603190,2,E8,nhe,co,PL,K1 bật occluded: bị che 100% góc nhìn bởi #6812(Bus),co
+2,L2,s02f01,6808,Car,2A202603166,2A202603190,2,E8,nhe,co,PL,K1 bật occluded: bị che 60% góc nhìn bởi #6812(Bus),co
+2,L2,s02f01,6812,Bus,2A202603166,2A202603190,2,E2,chinh,co,T,"K1 chỉnh đáy theo mặt đường phẳng (0.35->-0.24, gap=+0.59 m)",co
+2,L2,s02f01,6816,Car,2A202603166,2A202603190,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-1.81->-1.49, gap=-0.32 m)",co
+2,L2,s02f01,6817,Car,2A202603166,2A202603190,2,E8,nhe,co,PL,K1 bật occluded: bị che 100% góc nhìn bởi #6812(Bus),co
+2,L2,s03f48,6886,Car,2A202603166,2A202603190,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (3.78x1.49x1.40->3.78x1.60x1.40),co
+2,L2,s03f48,6895,Car,2A202603166,2A202603190,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (3.28x1.56x1.46->3.40x1.60x1.46),co
+2,L2,s04f38,6928,Car,2A202603166,2A202603190,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (4.20x1.60x1.51->4.20x1.60x1.51),co
+2,L2,s04f38,6928,Car,2A202603166,2A202603190,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-1.84->-1.50, gap=-0.33 m)",co
+2,L2,s04f38,6934,Car,2A202603166,2A202603190,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.43->-0.90, gap=+0.47 m)",co
+2,L2,s05f24,6963,Cyclist,2A202603166,2A202603190,2,E7,chinh,co,T,K1 căn khít tâm cụm 42 điểm LiDAR (dịch 1.51 m),khong
+2,L2,s05f24,7504,Bus,2A202603166,2A202603190,2,E7,chinh,co,T,K1 căn khít tâm cụm 295 điểm LiDAR (dịch 1.77 m),khong
+2,L2,s04f38,6922,Car,2A202603166,2A202603171,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=+0.61 m, v=+0.00 m)",co
+2,L3,s01f24,6985,Cyclist,2A202603171,2A202603199,2,E7,chinh,co,T,K1 căn khít tâm cụm 126 điểm LiDAR (dịch 0.24 m),khong
+2,L3,s01f24,7505,Cyclist,2A202603171,2A202603199,2,E7,chinh,co,T,K1 căn khít tâm cụm 367 điểm LiDAR (dịch 0.55 m),khong
+2,L3,s02f18,7014,Car,2A202603171,2A202603199,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.88->-1.19, gap=+0.31 m)",co
+2,L3,s02f18,7016,Cyclist,2A202603171,2A202603199,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (1.73x0.46x1.66->1.73x0.50x1.66),co
+2,L3,s02f18,7506,Pedestrian,2A202603171,2A202603199,2,E7,chinh,co,T,K1 căn khít tâm cụm 159 điểm LiDAR (dịch 0.38 m),khong
+2,L3,s03f00,7036,Car,2A202603171,2A202603199,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (4.08x1.58x1.37->4.08x1.60x1.37),co
+2,L3,s03f00,7047,Car,2A202603171,2A202603199,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-1.73->-1.22, gap=-0.51 m)",co
+2,L3,s05f30,7115,Car,2A202603171,2A202603199,2,E2,chinh,co,T,"K1 chỉnh đáy theo mặt đường phẳng (-0.59->-0.93, gap=+0.34 m)",co
+2,L3,s05f30,7507,Truck,2A202603171,2A202603199,2,E7,chinh,co,T,K1 căn khít tâm cụm 606 điểm LiDAR (dịch 0.72 m),khong
+2,L3,s01f24,6986,Car,2A202603171,2A202603190,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=-0.63 m, v=+0.00 m)",co
+2,L3,s02f18,7008,Car,2A202603171,2A202603190,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=+0.58 m, v=+0.00 m)",co
+2,L3,s02f18,7015,Car,2A202603171,2A202603190,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=-0.45 m, v=+0.00 m)",co
+2,L3,s03f00,7029,Car,2A202603171,2A202603190,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=-0.50 m, v=+0.00 m)",co
+2,L3,s03f59,7485,Bus,2A202603171,2A202603190,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=-0.67 m, v=+0.00 m)",co
+2,L4,s02f21,7166,Car,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.97->-1.29, gap=+0.32 m)",co
+2,L4,s02f21,7171,Car,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-1.24->-1.56, gap=+0.32 m)",co
+2,L4,s02f21,7173,Cyclist,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.62->-0.93, gap=+0.32 m)",co
+2,L4,s02f21,7186,Pedestrian,2A202603190,2A202603050,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (1.00x0.79x1.72->0.90x0.79x1.72),co
+2,L4,s04f00,7230,Car,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.67->-0.99, gap=+0.32 m)",co
+2,L4,s04f53,7247,Car,2A202603190,2A202603050,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (3.99x1.79x1.32->3.99x1.79x1.35),co
+2,L4,s04f53,7253,Car,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.64->-0.96, gap=+0.32 m)",co
+2,L4,s05f42,7266,Car,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (0.28->-0.08, gap=+0.36 m)",co
+2,L4,s05f42,7267,Car,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.59->-0.29, gap=-0.30 m)",co
+2,L4,s05f42,7279,Car,2A202603190,2A202603050,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.07->-0.56, gap=+0.49 m)",co
+2,L4,s03f11,7200,Car,2A202603190,2A202603199,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=+0.48 m, v=+0.00 m)",co
+2,L5,s01f43,7283,Car,2A202603199,2A202603166,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (3.67x1.82x1.34->3.67x1.82x1.35),co
+2,L5,s01f43,7292,Pedestrian,2A202603199,2A202603166,2,E3,chinh,co,PL,sửa biên Bảng 4.3 (1.00x0.82x1.57->0.90x0.82x1.57),co
+2,L5,s02f39,7322,Car,2A202603199,2A202603166,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.34->-0.64, gap=+0.30 m)",co
+2,L5,s03f23,7358,Car,2A202603199,2A202603166,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-1.14->-1.44, gap=+0.31 m)",co
+2,L5,s03f23,7363,Car,2A202603199,2A202603166,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.14->-0.49, gap=+0.36 m)",co
+2,L5,s05f07,7414,Car,2A202603199,2A202603166,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.63->-1.08, gap=+0.45 m)",co
+2,L5,s05f07,7421,Car,2A202603199,2A202603166,2,E2,chinh,co,PL,"K1 chỉnh đáy theo mặt đường phẳng (-0.68->-0.99, gap=+0.31 m)",co
+2,L5,s05f07,7508,Cyclist,2A202603199,2A202603166,2,E7,chinh,co,T,K1 căn khít tâm cụm 515 điểm LiDAR (dịch 0.25 m),khong
+2,L5,s05f07,7508,Cyclist,2A202603199,2A202603166,2,E8,nhe,co,T,K1 bật occluded: bị che 96% góc nhìn bởi #7421(Car),co
+2,L5,s04f18,7396,Car,2A202603199,2A202603050,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=+0.56 m, v=+0.00 m)",co
+2,L5,s04f18,7401,Car,2A202603199,2A202603050,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=-0.45 m, v=+0.00 m)",co
+2,L5,s05f07,7414,Car,2A202603199,2A202603050,3,E7,chinh,co,K1,"K2 căn tâm theo cụm hai đầu rõ (dịch u=-0.57 m, v=+0.00 m)",co
+2,L5,s05f07,7417,Car,2A202603199,2A202603050,3,E7,chinh,co,PL,"K2 căn tâm theo cụm hai đầu rõ (dịch u=-0.71 m, v=+0.00 m)",co
+2,L5,s05f07,7426,Car,2A202603199,2A202603050,3,E3,chinh,co,PL,K2 chỉnh biên Bảng 4.3 còn sót (3.94x1.58x1.41->3.94x1.60x1.41),co
