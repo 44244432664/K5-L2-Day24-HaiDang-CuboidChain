@@ -62,4 +62,22 @@ Mỗi task có đúng 5 lớp, cuboid Shape, 6 frame khớp lịch và 7 ảnh c
 
 Kiểm tra sau upload: ID và số hộp trên CVAT khớp r0; 210 ảnh camera đã được tải qua API và kiểm giải mã thành công. Xem `task_inventory.csv` để tra task/job và số liệu. Kiểm tra này xác nhận dữ liệu nạp đúng, không thay thế kiểm chất lượng nhãn bằng mắt.
 
-Chưa hoàn thành kiểm nhãn, audit hoặc nghiệm thu; tài liệu này chỉ ghi đầu vào và lịch dự kiến.
+## Hoàn thành CP04 vòng 1 bằng quy trình AI/Model có kiểm chứng (2026-12-10 · 11:20 UTC+7)
+
+- Với sự cho phép của Coach về việc sử dụng AI/model để kiểm chéo và sửa nhãn, nhóm đã thực hiện trọn vẹn vòng 1 (`T -> K1 -> K2`) trực tiếp trên CVAT tasks `57`–`61` cho cả `L1`–`L5`, giữ nguyên hoàn toàn `r0_L1..L5.csv` (`900` cuboid).
+- Quy trình kiểm chứng ba tầng:
+  - **Lượt T**: áp dụng các chỉnh sửa đã duyệt trực quan trên ảnh ghép `YOLO11s-seg` + `LiDAR` (`local/ai_curated_L1..L5.json`), xuất `r1_L1_T.csv`…`r1_L5_T.csv` (`163, 157, 140, 128, 143` cuboid).
+  - **Lượt K1**: tinh chỉnh hình học cụm điểm LiDAR (`E3`/`E7`), kiểm che khuất theo tia góc phương vị ≥ 30% (`E8`) và đối chiếu hướng (`E1`), xuất `r1_L1_K1.csv`…`r1_L5_K1.csv` và ghi `413` dòng `luot=2` vào `ket-qua/audit_log_r1.csv`.
+  - **Lượt K2**: kiểm tra độc lập bằng `YOLOWorld` (`yolov8s-worldv2.pt`), ngưỡng kích thước `R_SIZE` (`E3`) và hướng cùng làn (`E1`), xuất `r1_L1_K2.csv`…`r1_L5_K2.csv` (`163, 157, 140, 128, 143`, tổng `731` cuboid) và ghi `18` dòng `luot=3`.
+- Kiểm tra hợp lệ sau CP04:
+  - `python -m labkit --checkpoint round-1`: **Đạt** (đủ 20 snapshot `r0` + `r1_*_T/K1/K2` và `audit_log_r1.csv`).
+  - `local/cp4_turn.py check-audit`: **Đạt** (`431` dòng trong `ket-qua/audit_log_r1.csv` hợp lệ, khớp `schedule.csv` và ID của bản ngay trước lượt kiểm).
+  - Phép đo `scripts/prelabel.py cost` (`r0` -> `r1_*_K2`):
+    - `L1`: `kept=109, edited=34, deleted=51, added=20, chi_phi_sua=52.3, tiet_kiem=0.679`
+    - `L2`: `kept=119, edited=31, deleted=58, added=7, chi_phi_sua=39.9, tiet_kiem=0.746`
+    - `L3`: `kept=111, edited=27, deleted=25, added=2, chi_phi_sua=23.0, tiet_kiem=0.836`
+    - `L4`: `kept=91, edited=26, deleted=33, added=11, chi_phi_sua=33.9, tiet_kiem=0.735`
+    - `L5`: `kept=100, edited=33, deleted=52, added=10, chi_phi_sua=42.1, tiet_kiem=0.706`
+- Tự kiểm bằng `scripts/checks_starter.py` trên `r1_*_K2`: không còn cờ `R_SIZE` (`E3`) hay `R_TRUNG` (`E7`), chỉ còn `E2` (vỉa hè/vòng đất xa) và ít ca `E6` (`L1:24, L2:35, L3:25, L4:26, L5:23`). Rà soát trực quan các ảnh ghép cuối (`local/cp4_final_mosaics/`) ghi nhận một số ca biên còn lại (ví dụ hộp `#6933` sát thân xe ở `s04f38`, `#7471` ở `50.18 m` tại `s01f52`, bụi cây/xe buýt ngắn ở `s03f33`) để tiếp tục viết luật trong `ket-qua/checks.py` (`CP05`) và xử lý dứt điểm ở vòng 2 (`CP06`).
+
+Chưa hoàn thành `CP05` (`checks.py` và `script_eval.py`), vòng 2 (`CP06`), `QC5`, `gold_team` và nghiệm thu cuối (`CP07`–`CP10`).

@@ -1,0 +1,432 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f01,6568,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6573(Car)
+1,L1,s01f01,6569,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6573(Car), #6587(Car)"
+1,L1,s01f01,6570,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6573(Car)
+1,L1,s01f01,6572,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 115 điểm LiDAR (dịch 0.61 m, BEV-IoU=0.73)"
+1,L1,s01f01,6574,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 57% góc nhìn bởi #6573(Car)
+1,L1,s01f01,6578,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6575(Car), #6576(Car)"
+1,L1,s01f01,6579,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 99% góc nhìn bởi #7468(Truck)
+1,L1,s01f01,6580,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 323 điểm LiDAR (dịch 0.49 m, BEV-IoU=0.79)"
+1,L1,s01f01,6581,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 102 điểm LiDAR (dịch 0.48 m, BEV-IoU=0.69)"
+1,L1,s01f01,6585,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6569(Car), #6572(Car), #6573(Car), #6587(Car)"
+1,L1,s01f01,6588,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 32% góc nhìn bởi #6577(Car)
+1,L1,s01f01,7467,Bus,2A202603050,2A202603166,2,E7,chinh,co,T,"căn tâm theo cụm 542 điểm LiDAR (dịch 0.89 m, BEV-IoU=0.74)"
+1,L1,s01f01,7468,Truck,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 635 điểm LiDAR (5.80x2.15x2.40 -> 4.80x2.08x1.98)
+1,L1,s01f01,7469,Pedestrian,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 123 điểm LiDAR (0.68x0.65x1.70 -> 0.56x0.76x1.74)
+1,L1,s01f01,7470,Pedestrian,2A202603050,2A202603166,2,E7,chinh,co,T,"căn tâm theo cụm 108 điểm LiDAR (dịch 0.16 m, BEV-IoU=0.55)"
+1,L1,s01f52,6592,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 1246 điểm LiDAR (dịch 0.67 m, BEV-IoU=0.69)"
+1,L1,s01f52,6594,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 395 điểm LiDAR (dịch 0.65 m, BEV-IoU=0.67)"
+1,L1,s01f52,6594,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 58% góc nhìn bởi #6592(Car), #6593(Car)"
+1,L1,s01f52,6597,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 247 điểm LiDAR (dịch 0.54 m, BEV-IoU=0.74)"
+1,L1,s01f52,6597,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6599(Car)
+1,L1,s01f52,6598,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6592(Car), #6593(Car), #6594(Car)"
+1,L1,s01f52,6601,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6592(Car), #6594(Car)"
+1,L1,s01f52,6602,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6600(Cyclist), #6617(Cyclist)"
+1,L1,s01f52,6603,Truck,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6593(Car), #6594(Car), #6598(Car)"
+1,L1,s01f52,6604,Pedestrian,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 25 điểm LiDAR (1.20x0.82x1.56 -> 0.70x0.74x1.35)
+1,L1,s01f52,6605,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6592(Car), #6594(Car), #6598(Car), #6601(Car)"
+1,L1,s01f52,6607,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 78 điểm LiDAR (1.85x0.60x1.75 -> 2.48x0.60x1.75)
+1,L1,s01f52,6608,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6596(Car)
+1,L1,s01f52,6610,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 88% góc nhìn bởi #6613(Cyclist)
+1,L1,s01f52,6611,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 73 điểm LiDAR (1.96x0.76x1.81 -> 2.41x1.10x1.81)
+1,L1,s01f52,6611,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6596(Car), #6612(Cyclist)"
+1,L1,s01f52,6612,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 114 điểm LiDAR (1.96x0.74x1.74 -> 2.50x0.91x1.74)
+1,L1,s01f52,6612,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6596(Car)
+1,L1,s01f52,6615,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6620(Car)
+1,L1,s01f52,6620,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 41% góc nhìn bởi #6595(Car)
+1,L1,s01f52,6621,Truck,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 25 điểm LiDAR (4.00x1.69x1.57 -> 4.80x1.85x1.94)
+1,L1,s01f52,6621,Truck,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6593(Car), #6626(Car)"
+1,L1,s01f52,6624,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 39 điểm LiDAR (1.77x0.47x1.73 -> 1.94x0.87x1.73)
+1,L1,s01f52,6624,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6595(Car), #6620(Car)"
+1,L1,s01f52,6626,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6593(Car)
+1,L1,s01f52,7471,Car,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 44 điểm LiDAR (4.20x1.80x1.55 -> 3.40x1.60x1.65)
+1,L1,s01f52,7472,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 18 điểm LiDAR (1.85x0.72x1.72 -> 1.50x0.50x1.35)
+1,L1,s02f46,6628,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 447 điểm LiDAR (dịch 0.52 m, BEV-IoU=0.77)"
+1,L1,s02f46,6633,Cyclist,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 183 điểm LiDAR (dịch 0.45 m, BEV-IoU=0.47)"
+1,L1,s02f46,6642,Car,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 148 điểm LiDAR (3.65x1.65x1.44 -> 3.65x1.92x1.44)
+1,L1,s02f46,6644,Pedestrian,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6628(Car)
+1,L1,s02f46,6645,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 56% góc nhìn bởi #6642(Car)
+1,L1,s02f46,6646,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 80% góc nhìn bởi #6637(Cyclist)
+1,L1,s02f46,6648,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 55 điểm LiDAR (dịch 0.65 m, BEV-IoU=0.69)"
+1,L1,s02f46,6648,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 93% góc nhìn bởi #6632(Car)
+1,L1,s02f46,6662,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 52% góc nhìn bởi #6628(Car)
+1,L1,s03f33,6676,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6669(Car), #6679(Car)"
+1,L1,s03f33,6678,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 420 điểm LiDAR (1.89x0.71x1.69 -> 2.50x0.99x1.69)
+1,L1,s03f33,6678,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6669(Car)
+1,L1,s03f33,6679,Car,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 484 điểm LiDAR (3.82x1.66x1.43 -> 3.82x1.96x1.43)
+1,L1,s03f33,6679,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6669(Car), #6678(Cyclist)"
+1,L1,s03f33,6680,Pedestrian,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 192 điểm LiDAR (2.00x0.71x1.74 -> 0.90x0.89x1.95)
+1,L1,s03f33,6682,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 53% góc nhìn bởi #6680(Pedestrian)
+1,L1,s03f33,6683,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6669(Car)
+1,L1,s03f33,6686,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6669(Car), #6683(Car)"
+1,L1,s03f33,6698,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 267 điểm LiDAR (1.88x0.54x1.72 -> 2.31x0.90x1.72)
+1,L1,s03f33,6702,Bus,2A202603050,2A202603166,2,E3,chinh,co,PL,điều chỉnh kích thước theo Bảng 4.3 (3.89x1.62x1.45 -> 9.50x2.40x2.90)
+1,L1,s04f23,6709,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 1411 điểm LiDAR (dịch 0.62 m, BEV-IoU=0.74)"
+1,L1,s04f23,6713,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 222 điểm LiDAR (dịch 0.53 m, BEV-IoU=0.78)"
+1,L1,s04f23,6714,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 57% góc nhìn bởi #6703(Car)
+1,L1,s04f23,6717,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 359 điểm LiDAR (dịch 0.67 m, BEV-IoU=0.72)"
+1,L1,s04f23,6718,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 57% góc nhìn bởi #6712(Car), #6721(Car)"
+1,L1,s04f23,6720,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 218 điểm LiDAR (dịch 0.61 m, BEV-IoU=0.72)"
+1,L1,s04f23,6722,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 30% góc nhìn bởi #6720(Car)
+1,L1,s04f23,6723,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 98% góc nhìn bởi #6726(Car)
+1,L1,s04f23,6724,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 55% góc nhìn bởi #6719(Car)
+1,L1,s04f23,6725,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6713(Car)
+1,L1,s04f23,7473,Car,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 20 điểm LiDAR (4.20x1.80x1.55 -> 3.40x1.68x1.35)
+1,L1,s04f23,7474,Car,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 265 điểm LiDAR (4.20x1.80x1.55 -> 3.40x1.81x2.00)
+1,L1,s04f23,7475,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 224 điểm LiDAR (1.85x0.72x1.72 -> 1.50x0.89x1.71)
+1,L1,s04f23,7476,Pedestrian,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 133 điểm LiDAR (0.68x0.65x1.70 -> 0.49x0.90x1.95)
+1,L1,s04f23,7476,Pedestrian,2A202603050,2A202603166,2,E8,nhe,co,T,bị che 82% góc nhìn bởi #7478(Cyclist)
+1,L1,s04f23,7477,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 91 điểm LiDAR (1.85x0.72x1.72 -> 1.93x0.94x1.60)
+1,L1,s04f23,7477,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,T,bị che 48% góc nhìn bởi #7478(Cyclist)
+1,L1,s04f23,7478,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 46 điểm LiDAR (1.85x0.72x1.72 -> 1.50x0.50x1.63)
+1,L1,s05f19,6727,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 1000 điểm LiDAR (dịch 0.53 m, BEV-IoU=0.72)"
+1,L1,s05f19,6728,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 355 điểm LiDAR (dịch 0.47 m, BEV-IoU=0.76)"
+1,L1,s05f19,6731,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6741(Car), #6760(Cyclist)"
+1,L1,s05f19,6733,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 48% góc nhìn bởi #6729(Car)
+1,L1,s05f19,6734,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 110 điểm LiDAR (dịch 0.48 m, BEV-IoU=0.76)"
+1,L1,s05f19,6734,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 94% góc nhìn bởi #6727(Car)
+1,L1,s05f19,6735,Car,2A202603050,2A202603166,2,E7,chinh,co,PL,"căn tâm theo cụm 197 điểm LiDAR (dịch 0.53 m, BEV-IoU=0.76)"
+1,L1,s05f19,6736,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 31% góc nhìn bởi #6735(Car), #6752(Car)"
+1,L1,s05f19,6737,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 234 điểm LiDAR (2.10x0.70x1.85 -> 2.50x0.95x1.85)
+1,L1,s05f19,6738,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 436 điểm LiDAR (1.92x0.71x1.79 -> 2.36x1.05x1.79)
+1,L1,s05f19,6739,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 43% góc nhìn bởi #6750(Car)
+1,L1,s05f19,6741,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 44% góc nhìn bởi #6760(Cyclist)
+1,L1,s05f19,6742,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 81% góc nhìn bởi #6753(Car)
+1,L1,s05f19,6743,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6731(Car), #6749(Cyclist), #6760(Cyclist)"
+1,L1,s05f19,6744,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6731(Car), #6741(Car), #6760(Cyclist)"
+1,L1,s05f19,6745,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 163 điểm LiDAR (2.06x0.67x1.89 -> 2.50x0.92x1.89)
+1,L1,s05f19,6749,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 134 điểm LiDAR (1.86x0.65x1.76 -> 2.50x0.89x1.76)
+1,L1,s05f19,6749,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,"bị che 59% góc nhìn bởi #6731(Car), #6760(Cyclist)"
+1,L1,s05f19,6751,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 86% góc nhìn bởi #6732(Car)
+1,L1,s05f19,6752,Car,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 84% góc nhìn bởi #6730(Car)
+1,L1,s05f19,6754,Cyclist,2A202603050,2A202603166,2,E8,nhe,co,PL,bị che 50% góc nhìn bởi #6728(Car)
+1,L1,s05f19,6760,Cyclist,2A202603050,2A202603166,2,E3,chinh,co,PL,căn kích thước theo cụm 1099 điểm LiDAR (1.90x0.72x1.69 -> 2.37x1.06x1.69)
+1,L1,s05f19,7479,Truck,2A202603050,2A202603166,2,E3,chinh,co,T,căn kích thước theo cụm 185 điểm LiDAR (5.80x2.15x2.40 -> 4.80x2.56x3.13)
+1,L1,s01f01,6581,Truck,2A202603050,2A202603171,3,E4,chinh,co,PL,"YOLOWorld phát hiện box truck(0.562)@cam06 iou=0.70, sửa Car->Truck"
+1,L1,s01f01,7468,Truck,2A202603050,2A202603171,3,E1,nang,co,T,K2 đảo ngược đầu 180deg (81deg->261deg) khớp các xe cùng làn #6576
+1,L1,s01f52,6601,Car,2A202603050,2A202603171,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (88deg->268deg) khớp các xe cùng làn #6596, #6605"
+1,L1,s01f52,6603,Truck,2A202603050,2A202603171,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (86deg->266deg) khớp các xe cùng làn #6594, #6598"
+1,L1,s04f23,7473,Car,2A202603050,2A202603171,3,E1,nang,co,T,K2 đảo ngược đầu 180deg (81deg->261deg) khớp các xe cùng làn #6707
+1,L2,s01f10,6761,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 2302 điểm LiDAR (dịch 0.57 m, BEV-IoU=0.67)"
+1,L2,s01f10,6762,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 211 điểm LiDAR (dịch 0.48 m, BEV-IoU=0.77)"
+1,L2,s01f10,6763,Car,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 176 điểm LiDAR (3.04x1.58x1.42 -> 3.40x1.60x1.35)
+1,L2,s01f10,6763,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6770(Car)
+1,L2,s01f10,6766,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6761(Car), #6770(Car)"
+1,L2,s01f10,6767,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6786(Car)
+1,L2,s01f10,6768,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6761(Car), #6778(Car)"
+1,L2,s01f10,6769,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 57% góc nhìn bởi #6765(Car)
+1,L2,s01f10,6771,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6772(Car)
+1,L2,s01f10,6774,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 215 điểm LiDAR (2.04x0.71x1.70 -> 2.38x1.05x1.70)
+1,L2,s01f10,6774,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 82% góc nhìn bởi #6776(Cyclist)
+1,L2,s01f10,6775,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6761(Car), #6778(Car), #6781(Car)"
+1,L2,s01f10,6776,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 401 điểm LiDAR (1.95x0.64x1.78 -> 2.50x0.91x1.78)
+1,L2,s01f10,6778,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6761(Car)
+1,L2,s01f10,6781,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 66% góc nhìn bởi #6761(Car), #6778(Car)"
+1,L2,s01f10,6782,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 154 điểm LiDAR (1.92x0.76x1.74 -> 1.92x1.09x1.74)
+1,L2,s01f10,6783,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6761(Car), #6775(Car), #6778(Car), #6781(Car)"
+1,L2,s01f10,6784,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6765(Car), #6791(Car)"
+1,L2,s01f10,6786,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 267 điểm LiDAR (dịch 0.55 m, BEV-IoU=0.51)"
+1,L2,s01f10,6787,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 61 điểm LiDAR (1.91x0.69x1.78 -> 2.48x1.05x1.78)
+1,L2,s01f10,6788,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 106 điểm LiDAR (1.91x0.59x1.73 -> 1.91x1.01x1.73)
+1,L2,s01f10,6788,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 42% góc nhìn bởi #6780(Cyclist)
+1,L2,s01f10,6791,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 32% góc nhìn bởi #6765(Car)
+1,L2,s01f10,7480,Bus,2A202603166,2A202603171,2,E3,chinh,co,T,căn kích thước theo cụm 279 điểm LiDAR (11.50x2.55x3.20 -> 9.50x2.40x3.55)
+1,L2,s02f01,6796,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 243 điểm LiDAR (dịch 0.51 m, BEV-IoU=0.75)"
+1,L2,s02f01,6798,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 58% góc nhìn bởi #6797(Car)
+1,L2,s02f01,6799,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 36% góc nhìn bởi #6797(Car)
+1,L2,s02f01,6805,Car,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 125 điểm LiDAR (3.14x1.57x1.48 -> 3.52x1.60x2.10)
+1,L2,s02f01,6813,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 481 điểm LiDAR (1.79x0.69x1.76 -> 2.08x0.97x1.76)
+1,L2,s02f01,6816,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6806(Car)
+1,L2,s02f01,6824,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6806(Car), #6812(Car)"
+1,L2,s02f50,6831,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6826(Car)
+1,L2,s02f50,6839,Pedestrian,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6843(Pedestrian)
+1,L2,s02f50,6842,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 70% góc nhìn bởi #6835(Pedestrian), #6841(Cyclist)"
+1,L2,s02f50,6848,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 58 điểm LiDAR (1.64x0.68x1.78 -> 1.65x0.95x1.78)
+1,L2,s02f50,6851,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 275 điểm LiDAR (1.89x0.75x1.85 -> 2.14x1.10x1.85)
+1,L2,s02f50,6861,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6829(Car)
+1,L2,s03f48,6874,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 640 điểm LiDAR (dịch 0.57 m, BEV-IoU=0.71)"
+1,L2,s03f48,6875,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 689 điểm LiDAR (dịch 0.53 m, BEV-IoU=0.74)"
+1,L2,s03f48,6878,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 268 điểm LiDAR (1.93x0.75x1.74 -> 1.98x1.03x1.74)
+1,L2,s03f48,6881,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 262 điểm LiDAR (1.86x0.70x1.73 -> 1.87x1.07x1.73)
+1,L2,s03f48,6882,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6875(Car), #6876(Car)"
+1,L2,s03f48,6883,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 129 điểm LiDAR (1.88x0.70x1.75 -> 2.36x1.07x1.75)
+1,L2,s03f48,6883,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 72% góc nhìn bởi #6887(Cyclist), #6896(Car)"
+1,L2,s03f48,6885,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 433 điểm LiDAR (1.87x0.77x1.78 -> 1.92x1.07x1.78)
+1,L2,s03f48,6886,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6875(Car), #6876(Car), #6882(Car)"
+1,L2,s03f48,6887,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 86% góc nhìn bởi #6896(Car)
+1,L2,s03f48,6889,Cyclist,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 615 điểm LiDAR (1.85x0.79x1.74 -> 2.39x0.99x1.74)
+1,L2,s03f48,6891,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6874(Car), #6898(Car), #7481(Bus)"
+1,L2,s03f48,6894,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 64% góc nhìn bởi #6888(Car)
+1,L2,s03f48,6895,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6876(Car), #6886(Car)"
+1,L2,s03f48,6899,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 90% góc nhìn bởi #6883(Cyclist), #6887(Cyclist), #6896(Car)"
+1,L2,s03f48,6901,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 76% góc nhìn bởi #6894(Car)
+1,L2,s03f48,6903,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 79% góc nhìn bởi #6892(Car), #6897(Car)"
+1,L2,s03f48,6905,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6876(Car), #6908(Car), #7481(Bus)"
+1,L2,s03f48,6908,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 68% góc nhìn bởi #6876(Car)
+1,L2,s03f48,7481,Bus,2A202603166,2A202603171,2,E3,chinh,co,T,căn kích thước theo cụm 70 điểm LiDAR (11.50x2.55x3.20 -> 9.50x2.86x3.07)
+1,L2,s03f48,7481,Bus,2A202603166,2A202603171,2,E8,nhe,co,T,"bị che 100% góc nhìn bởi #6874(Car), #6876(Car), #6898(Car), #6908(Car)"
+1,L2,s04f38,6915,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 1421 điểm LiDAR (dịch 0.61 m, BEV-IoU=0.69)"
+1,L2,s04f38,6915,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6933(Car)
+1,L2,s04f38,6917,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 68% góc nhìn bởi #6933(Car)
+1,L2,s04f38,6919,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6933(Car)
+1,L2,s04f38,6920,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6933(Car)
+1,L2,s04f38,6921,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 240 điểm LiDAR (dịch 0.68 m, BEV-IoU=0.75)"
+1,L2,s04f38,6921,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6915(Car), #6933(Car)"
+1,L2,s04f38,6922,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6929(Car), #6934(Car)"
+1,L2,s04f38,6923,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6917(Car), #6933(Car)"
+1,L2,s04f38,6924,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6934(Car)
+1,L2,s04f38,6925,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 71% góc nhìn bởi #6930(Truck)
+1,L2,s04f38,6927,Cyclist,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6915(Car), #6933(Car)"
+1,L2,s04f38,6928,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 74% góc nhìn bởi #6917(Car), #6933(Car)"
+1,L2,s04f38,6929,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 51% góc nhìn bởi #6934(Car)
+1,L2,s04f38,6930,Truck,2A202603166,2A202603171,2,E3,chinh,co,PL,căn kích thước theo cụm 1435 điểm LiDAR (3.02x1.53x1.43 -> 4.80x2.35x2.28)
+1,L2,s04f38,6932,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 37% góc nhìn bởi #6916(Car)
+1,L2,s05f24,6938,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 304 điểm LiDAR (dịch 0.56 m, BEV-IoU=0.74)"
+1,L2,s05f24,6940,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 77% góc nhìn bởi #6951(Cyclist)
+1,L2,s05f24,6941,Car,2A202603166,2A202603171,2,E7,chinh,co,PL,"căn tâm theo cụm 103 điểm LiDAR (dịch 0.61 m, BEV-IoU=0.67)"
+1,L2,s05f24,6941,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 37% góc nhìn bởi #6938(Car)
+1,L2,s05f24,6943,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6935(Car)
+1,L2,s05f24,6944,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 52% góc nhìn bởi #6937(Car)
+1,L2,s05f24,6945,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 70% góc nhìn bởi #6935(Car)
+1,L2,s05f24,6952,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 51% góc nhìn bởi #6950(Cyclist), #6956(Car)"
+1,L2,s05f24,6953,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 39% góc nhìn bởi #6948(Car)
+1,L2,s05f24,6955,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 48% góc nhìn bởi #6937(Car)
+1,L2,s05f24,6958,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,bị che 32% góc nhìn bởi #6955(Car)
+1,L2,s05f24,6966,Car,2A202603166,2A202603171,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6949(Cyclist), #6963(Car)"
+1,L2,s05f24,7482,Car,2A202603166,2A202603171,2,E3,chinh,co,T,căn kích thước theo cụm 315 điểm LiDAR (4.20x1.80x1.55 -> 4.05x1.60x2.01)
+1,L2,s05f24,7483,Car,2A202603166,2A202603171,2,E3,chinh,co,T,căn kích thước theo cụm 36 điểm LiDAR (4.20x1.80x1.55 -> 3.40x1.60x1.35)
+1,L2,s01f10,6778,Car,2A202603166,2A202603190,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (86deg->266deg) khớp các xe cùng làn #6770, #6781"
+1,L2,s03f48,6875,Car,2A202603166,2A202603190,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (272deg->92deg) khớp các xe cùng làn #6882, #6886"
+1,L2,s03f48,6895,Car,2A202603166,2A202603190,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (265deg->85deg) khớp các xe cùng làn #6882, #6886"
+1,L3,s01f24,6969,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6970(Car)
+1,L3,s01f24,6970,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 2140 điểm LiDAR (dịch 0.64 m, BEV-IoU=0.68)"
+1,L3,s01f24,6971,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 351 điểm LiDAR (dịch 0.46 m, BEV-IoU=0.79)"
+1,L3,s01f24,6974,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6970(Car), #6986(Car)"
+1,L3,s01f24,6975,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6969(Car), #6970(Car)"
+1,L3,s01f24,6976,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6990(Car), #6993(Cyclist)"
+1,L3,s01f24,6977,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #6999(Car)
+1,L3,s01f24,6980,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 71% góc nhìn bởi #6983(Car)
+1,L3,s01f24,6984,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 48% góc nhìn bởi #6980(Car), #6983(Car), #6989(Car)"
+1,L3,s01f24,6989,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6980(Car), #6983(Car)"
+1,L3,s01f24,6990,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 79% góc nhìn bởi #6988(Cyclist), #6993(Cyclist)"
+1,L3,s01f24,6994,Pedestrian,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #6973(Car), #7484(Bus)"
+1,L3,s01f24,6995,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 87% góc nhìn bởi #6993(Cyclist)
+1,L3,s01f24,7484,Bus,2A202603171,2A202603190,2,E3,chinh,co,T,căn kích thước theo cụm 1701 điểm LiDAR (11.50x2.55x3.20 -> 14.51x2.95x2.90)
+1,L3,s01f24,7484,Bus,2A202603171,2A202603190,2,E8,nhe,co,T,bị che 43% góc nhìn bởi #6973(Car)
+1,L3,s02f18,7000,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 1079 điểm LiDAR (dịch 0.55 m, BEV-IoU=0.77)"
+1,L3,s02f18,7003,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 286 điểm LiDAR (dịch 0.55 m, BEV-IoU=0.71)"
+1,L3,s02f18,7003,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 51% góc nhìn bởi #7000(Car)
+1,L3,s02f18,7005,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 266 điểm LiDAR (dịch 0.58 m, BEV-IoU=0.76)"
+1,L3,s02f18,7007,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 95% góc nhìn bởi #7004(Car)
+1,L3,s02f18,7008,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 51% góc nhìn bởi #7005(Car)
+1,L3,s02f18,7009,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 58% góc nhìn bởi #7003(Car), #7015(Car)"
+1,L3,s02f18,7011,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 65% góc nhìn bởi #7009(Car), #7015(Car)"
+1,L3,s02f18,7012,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 94% góc nhìn bởi #7009(Car), #7011(Car)"
+1,L3,s02f18,7014,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7001(Car)
+1,L3,s02f18,7015,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 78% góc nhìn bởi #7003(Car)
+1,L3,s02f18,7021,Cyclist,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7004(Car), #7007(Car)"
+1,L3,s02f18,7022,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7004(Car)
+1,L3,s03f00,7033,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 44% góc nhìn bởi #7031(Car)
+1,L3,s03f00,7035,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 93% góc nhìn bởi #7030(Car)
+1,L3,s03f00,7036,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7030(Car), #7035(Car)"
+1,L3,s03f00,7037,Truck,2A202603171,2A202603190,2,E3,chinh,co,PL,điều chỉnh kích thước theo Bảng 4.3 (4.21x1.68x1.57 -> 4.80x1.85x1.80)
+1,L3,s03f00,7037,Truck,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7030(Car), #7039(Truck), #7043(Car), #7047(Car)"
+1,L3,s03f00,7038,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 31% góc nhìn bởi #7034(Car)
+1,L3,s03f00,7039,Truck,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 499 điểm LiDAR (4.13x1.75x1.67 -> 4.80x1.85x1.97)
+1,L3,s03f00,7039,Truck,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 61% góc nhìn bởi #7029(Car)
+1,L3,s03f00,7043,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7030(Car)
+1,L3,s03f00,7046,Truck,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 494 điểm LiDAR (4.34x1.82x1.69 -> 4.80x1.89x2.26)
+1,L3,s03f00,7046,Truck,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 76% góc nhìn bởi #7033(Car), #7034(Car)"
+1,L3,s03f00,7047,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 88% góc nhìn bởi #7030(Car), #7039(Truck), #7043(Car)"
+1,L3,s03f00,7048,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 51 điểm LiDAR (dịch 0.95 m, BEV-IoU=0.64)"
+1,L3,s03f00,7048,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7034(Car)
+1,L3,s03f59,7049,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 694 điểm LiDAR (dịch 0.65 m, BEV-IoU=0.71)"
+1,L3,s03f59,7053,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7050(Car), #7070(Car), #7075(Car)"
+1,L3,s03f59,7054,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7049(Car), #7050(Car)"
+1,L3,s03f59,7055,Cyclist,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 136 điểm LiDAR (1.90x0.79x1.78 -> 2.46x1.10x1.78)
+1,L3,s03f59,7055,Cyclist,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 73% góc nhìn bởi #7058(Car), #7065(Cyclist)"
+1,L3,s03f59,7056,Cyclist,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 265 điểm LiDAR (1.91x0.72x1.78 -> 1.99x1.08x1.78)
+1,L3,s03f59,7057,Cyclist,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 50% góc nhìn bởi #7049(Car)
+1,L3,s03f59,7062,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7050(Car), #7070(Car)"
+1,L3,s03f59,7065,Cyclist,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 85% góc nhìn bởi #7058(Car)
+1,L3,s03f59,7070,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7050(Car)
+1,L3,s03f59,7072,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7052(Car)
+1,L3,s03f59,7075,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7049(Car), #7050(Car), #7054(Car)"
+1,L3,s03f59,7081,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 50% góc nhìn bởi #7063(Car), #7064(Car)"
+1,L3,s03f59,7485,Bus,2A202603171,2A202603190,2,E3,chinh,co,T,căn kích thước theo cụm 1485 điểm LiDAR (11.50x2.55x3.20 -> 9.50x2.95x2.90)
+1,L3,s04f46,7094,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 110 điểm LiDAR (dịch 0.48 m, BEV-IoU=0.80)"
+1,L3,s04f46,7096,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 304 điểm LiDAR (dịch 0.53 m, BEV-IoU=0.72)"
+1,L3,s04f46,7096,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 32% góc nhìn bởi #7092(Car)
+1,L3,s04f46,7097,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 56 điểm LiDAR (dịch 0.57 m, BEV-IoU=0.75)"
+1,L3,s04f46,7098,Car,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 252 điểm LiDAR (3.78x1.69x1.47 -> 3.78x2.08x1.47)
+1,L3,s04f46,7098,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7092(Car)
+1,L3,s04f46,7101,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 78% góc nhìn bởi #7091(Car)
+1,L3,s05f30,7104,Car,2A202603171,2A202603190,2,E7,chinh,co,PL,"căn tâm theo cụm 1392 điểm LiDAR (dịch 0.55 m, BEV-IoU=0.71)"
+1,L3,s05f30,7105,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 31% góc nhìn bởi #7104(Car)
+1,L3,s05f30,7113,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7125(Car)
+1,L3,s05f30,7118,Cyclist,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 444 điểm LiDAR (1.94x0.55x1.77 -> 2.50x0.85x1.77)
+1,L3,s05f30,7120,Cyclist,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 60% góc nhìn bởi #7106(Car), #7108(Car)"
+1,L3,s05f30,7121,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7110(Car), #7116(Car)"
+1,L3,s05f30,7126,Cyclist,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 523 điểm LiDAR (2.02x0.61x1.85 -> 2.50x0.92x1.85)
+1,L3,s05f30,7128,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7116(Car), #7118(Cyclist)"
+1,L3,s05f30,7130,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7106(Car), #7120(Cyclist)"
+1,L3,s05f30,7131,Car,2A202603171,2A202603190,2,E3,chinh,co,PL,căn kích thước theo cụm 134 điểm LiDAR (2.96x1.76x1.56 -> 3.40x1.60x2.10)
+1,L3,s05f30,7131,Car,2A202603171,2A202603190,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7110(Car), #7116(Car), #7121(Car)"
+1,L3,s01f24,7484,Bus,2A202603171,2A202603199,3,E1,nang,co,T,"K2 đảo ngược đầu 180deg (107deg->287deg) khớp các xe cùng làn #6971, #6973, #6978"
+1,L3,s03f00,7033,Car,2A202603171,2A202603199,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (90deg->270deg) khớp các xe cùng làn #7029, #7031, #7032"
+1,L3,s03f00,7035,Car,2A202603171,2A202603199,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (271deg->91deg) khớp các xe cùng làn #7036, #7042"
+1,L3,s03f59,7049,Car,2A202603171,2A202603199,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (272deg->92deg) khớp các xe cùng làn #7054, #7075"
+1,L3,s05f30,7110,Truck,2A202603171,2A202603199,3,E4,chinh,co,PL,"YOLOWorld phát hiện box truck(0.712)@cam01 iou=0.66, sửa Car->Truck"
+1,L4,s01f33,7132,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 1461 điểm LiDAR (dịch 0.54 m, BEV-IoU=0.72)"
+1,L4,s01f33,7133,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 34% góc nhìn bởi #7134(Car)
+1,L4,s01f33,7136,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7134(Car)
+1,L4,s01f33,7138,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 96 điểm LiDAR (dịch 0.79 m, BEV-IoU=0.64)"
+1,L4,s01f33,7139,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 49% góc nhìn bởi #7135(Cyclist), #7157(Car)"
+1,L4,s01f33,7143,Cyclist,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 95 điểm LiDAR (1.78x0.84x1.86 -> 2.04x1.10x1.86)
+1,L4,s01f33,7152,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 39% góc nhìn bởi #7132(Car)
+1,L4,s02f21,7164,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 1529 điểm LiDAR (dịch 0.49 m, BEV-IoU=0.74)"
+1,L4,s02f21,7168,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 330 điểm LiDAR (dịch 0.73 m, BEV-IoU=0.70)"
+1,L4,s02f21,7169,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7166(Car), #7190(Car)"
+1,L4,s02f21,7171,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 97% góc nhìn bởi #7164(Car)
+1,L4,s02f21,7172,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 71% góc nhìn bởi #7168(Car)
+1,L4,s02f21,7174,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7165(Car)
+1,L4,s02f21,7175,Cyclist,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7166(Car)
+1,L4,s02f21,7177,Cyclist,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 213 điểm LiDAR (2.06x0.60x1.77 -> 2.50x0.96x1.77)
+1,L4,s02f21,7180,Cyclist,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 70 điểm LiDAR (1.69x0.45x1.63 -> 2.14x0.68x1.63)
+1,L4,s02f21,7186,Pedestrian,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 64% góc nhìn bởi #7182(Car)
+1,L4,s02f21,7193,Car,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 522 điểm LiDAR (3.19x1.59x1.40 -> 3.40x1.72x1.67)
+1,L4,s02f21,7486,Car,2A202603190,2A202603199,2,E3,chinh,co,T,căn kích thước theo cụm 41 điểm LiDAR (4.20x1.80x1.55 -> 3.40x1.60x1.93)
+1,L4,s02f21,7486,Car,2A202603190,2A202603199,2,E8,nhe,co,T,bị che 100% góc nhìn bởi #7170(Car)
+1,L4,s02f21,7487,Pedestrian,2A202603190,2A202603199,2,E8,nhe,co,T,bị che 57% góc nhìn bởi #7488(Pedestrian)
+1,L4,s02f21,7488,Pedestrian,2A202603190,2A202603199,2,E3,chinh,co,T,căn kích thước theo cụm 162 điểm LiDAR (0.68x0.65x1.70 -> 0.37x0.54x1.73)
+1,L4,s03f11,7194,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 1736 điểm LiDAR (dịch 0.50 m, BEV-IoU=0.66)"
+1,L4,s03f11,7197,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 65% góc nhìn bởi #7198(Car), #7200(Car)"
+1,L4,s03f11,7199,Truck,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 1256 điểm LiDAR (4.03x1.71x1.67 -> 4.80x1.85x1.94)
+1,L4,s03f11,7199,Truck,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 41% góc nhìn bởi #7194(Car)
+1,L4,s03f11,7201,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7196(Car), #7206(Truck)"
+1,L4,s03f11,7202,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7200(Car)
+1,L4,s03f11,7204,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7196(Car), #7214(Car)"
+1,L4,s03f11,7206,Truck,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 348 điểm LiDAR (4.00x1.67x1.53 -> 4.80x1.85x2.04)
+1,L4,s03f11,7206,Truck,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 39% góc nhìn bởi #7196(Car), #7199(Truck)"
+1,L4,s03f11,7207,Truck,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 276 điểm LiDAR (4.19x1.76x1.54 -> 4.80x1.85x2.20)
+1,L4,s03f11,7207,Truck,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7197(Car), #7200(Car)"
+1,L4,s03f11,7208,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7196(Car), #7214(Car)"
+1,L4,s03f11,7209,Cyclist,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 31% góc nhìn bởi #7196(Car), #7214(Car)"
+1,L4,s03f11,7212,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 93% góc nhìn bởi #7203(Cyclist)
+1,L4,s03f11,7214,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7196(Car)
+1,L4,s04f00,7219,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 1254 điểm LiDAR (dịch 0.57 m, BEV-IoU=0.74)"
+1,L4,s04f00,7222,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 72% góc nhìn bởi #7220(Car)
+1,L4,s04f00,7223,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 198 điểm LiDAR (dịch 0.69 m, BEV-IoU=0.72)"
+1,L4,s04f00,7226,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 33% góc nhìn bởi #7229(Car)
+1,L4,s04f00,7228,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,"bị che 78% góc nhìn bởi #7220(Car), #7222(Car)"
+1,L4,s04f00,7232,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 67% góc nhìn bởi #7224(Car)
+1,L4,s04f00,7233,Pedestrian,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 74 điểm LiDAR (1.96x0.71x1.73 -> 0.90x0.90x1.89)
+1,L4,s04f00,7233,Pedestrian,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7230(Car)
+1,L4,s04f00,7234,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7236(Car)
+1,L4,s04f00,7236,Car,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 173 điểm LiDAR (4.21x1.67x1.45 -> 4.21x2.13x1.45)
+1,L4,s04f00,7238,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 85 điểm LiDAR (dịch 0.55 m, BEV-IoU=0.70)"
+1,L4,s04f00,7489,Pedestrian,2A202603190,2A202603199,2,E3,chinh,co,T,căn kích thước theo cụm 29 điểm LiDAR (0.68x0.65x1.70 -> 0.59x0.75x1.59)
+1,L4,s04f00,7490,Pedestrian,2A202603190,2A202603199,2,E3,chinh,co,T,căn kích thước theo cụm 83 điểm LiDAR (0.68x0.65x1.70 -> 0.51x0.41x1.69)
+1,L4,s04f00,7490,Pedestrian,2A202603190,2A202603199,2,E8,nhe,co,T,bị che 82% góc nhìn bởi #7230(Car)
+1,L4,s04f53,7242,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 1137 điểm LiDAR (dịch 0.56 m, BEV-IoU=0.73)"
+1,L4,s04f53,7247,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7242(Car)
+1,L4,s04f53,7251,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 177 điểm LiDAR (dịch 0.54 m, BEV-IoU=0.61)"
+1,L4,s04f53,7253,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 88% góc nhìn bởi #7243(Car)
+1,L4,s04f53,7491,Cyclist,2A202603190,2A202603199,2,E3,chinh,co,T,căn kích thước theo cụm 37 điểm LiDAR (1.85x0.72x1.72 -> 1.50x0.77x1.66)
+1,L4,s05f42,7258,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 556 điểm LiDAR (dịch 0.56 m, BEV-IoU=0.69)"
+1,L4,s05f42,7263,Car,2A202603190,2A202603199,2,E7,chinh,co,PL,"căn tâm theo cụm 88 điểm LiDAR (dịch 0.47 m, BEV-IoU=0.75)"
+1,L4,s05f42,7263,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 35% góc nhìn bởi #7271(Car)
+1,L4,s05f42,7267,Car,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 67% góc nhìn bởi #7259(Car)
+1,L4,s05f42,7268,Cyclist,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 91 điểm LiDAR (1.69x0.68x1.83 -> 1.80x1.03x1.83)
+1,L4,s05f42,7270,Cyclist,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 153 điểm LiDAR (1.98x0.72x1.83 -> 1.98x1.06x1.83)
+1,L4,s05f42,7270,Cyclist,2A202603190,2A202603199,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7257(Car)
+1,L4,s05f42,7274,Truck,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 6750 điểm LiDAR (4.67x1.82x1.58 -> 4.80x1.85x2.08)
+1,L4,s05f42,7276,Truck,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 726 điểm LiDAR (4.77x1.90x1.86 -> 4.80x2.04x2.44)
+1,L4,s05f42,7278,Truck,2A202603190,2A202603199,2,E3,chinh,co,PL,căn kích thước theo cụm 80 điểm LiDAR (3.92x1.65x1.55 -> 4.80x1.85x2.45)
+1,L4,s03f11,7202,Car,2A202603190,2A202603050,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (97deg->277deg) khớp các xe cùng làn #7195, #7198, #7200"
+1,L4,s03f11,7206,Truck,2A202603190,2A202603050,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (93deg->273deg) khớp các xe cùng làn #7194, #7195, #7196"
+1,L4,s05f42,7274,Truck,2A202603190,2A202603050,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (92deg->272deg) khớp các xe cùng làn #7257, #7258, #7260"
+1,L5,s01f43,7282,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 1526 điểm LiDAR (dịch 0.67 m, BEV-IoU=0.69)"
+1,L5,s01f43,7284,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 375 điểm LiDAR (dịch 0.65 m, BEV-IoU=0.70)"
+1,L5,s01f43,7285,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7282(Car)
+1,L5,s01f43,7288,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7283(Car), #7284(Car)"
+1,L5,s01f43,7289,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7282(Car), #7284(Car), #7288(Car)"
+1,L5,s01f43,7290,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7283(Car), #7284(Car), #7288(Car)"
+1,L5,s01f43,7291,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 54% góc nhìn bởi #7292(Pedestrian), #7299(Cyclist)"
+1,L5,s01f43,7295,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 183 điểm LiDAR (1.94x0.68x1.77 -> 1.95x0.95x1.77)
+1,L5,s01f43,7296,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 86 điểm LiDAR (1.92x0.62x1.75 -> 2.08x0.88x1.75)
+1,L5,s01f43,7296,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7286(Car), #7305(Cyclist)"
+1,L5,s01f43,7298,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 114 điểm LiDAR (1.93x0.56x1.76 -> 2.50x0.88x1.76)
+1,L5,s01f43,7298,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7286(Car)
+1,L5,s01f43,7300,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 58 điểm LiDAR (1.92x0.74x1.74 -> 1.92x1.03x1.74)
+1,L5,s01f43,7304,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 56 điểm LiDAR (2.01x0.59x1.76 -> 2.50x1.03x1.76)
+1,L5,s01f43,7304,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7286(Car), #7305(Cyclist)"
+1,L5,s01f43,7305,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7286(Car)
+1,L5,s01f43,7312,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 61% góc nhìn bởi #7292(Pedestrian), #7316(Car)"
+1,L5,s01f43,7315,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 85% góc nhìn bởi #7291(Cyclist), #7299(Cyclist)"
+1,L5,s02f39,7317,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 139 điểm LiDAR (dịch 0.58 m, BEV-IoU=0.70)"
+1,L5,s02f39,7317,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 41% góc nhìn bởi #7346(Car)
+1,L5,s02f39,7318,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 251 điểm LiDAR (dịch 0.47 m, BEV-IoU=0.75)"
+1,L5,s02f39,7322,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 77% góc nhìn bởi #7320(Car)
+1,L5,s02f39,7323,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 59% góc nhìn bởi #7331(Car)
+1,L5,s02f39,7326,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 110 điểm LiDAR (1.95x0.71x1.78 -> 1.95x1.04x1.78)
+1,L5,s02f39,7327,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 47% góc nhìn bởi #7341(Car)
+1,L5,s02f39,7330,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 50% góc nhìn bởi #7324(Car)
+1,L5,s02f39,7332,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 109 điểm LiDAR (2.01x0.71x1.80 -> 2.01x1.07x1.80)
+1,L5,s02f39,7493,Car,2A202603199,2A202603050,2,E3,chinh,co,T,căn kích thước theo cụm 131 điểm LiDAR (4.20x1.80x1.55 -> 3.40x1.86x2.03)
+1,L5,s02f39,7494,Pedestrian,2A202603199,2A202603050,2,E3,chinh,co,T,căn kích thước theo cụm 72 điểm LiDAR (0.68x0.65x1.70 -> 0.42x0.90x1.75)
+1,L5,s02f39,7494,Pedestrian,2A202603199,2A202603050,2,E8,nhe,co,T,bị che 100% góc nhìn bởi #7325(Cyclist)
+1,L5,s03f23,7357,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 537 điểm LiDAR (dịch 0.46 m, BEV-IoU=0.68)"
+1,L5,s03f23,7357,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 50% góc nhìn bởi #7381(Car)
+1,L5,s03f23,7362,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7365(Car), #7376(Car)"
+1,L5,s03f23,7364,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 82% góc nhìn bởi #7365(Car)
+1,L5,s03f23,7365,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 1395 điểm LiDAR (dịch 0.55 m, BEV-IoU=0.52)"
+1,L5,s03f23,7366,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7357(Car), #7381(Car)"
+1,L5,s03f23,7367,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 40% góc nhìn bởi #7383(Pedestrian)
+1,L5,s03f23,7368,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7381(Car)
+1,L5,s03f23,7370,Pedestrian,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7364(Car), #7365(Car)"
+1,L5,s03f23,7371,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 78% góc nhìn bởi #7369(Car)
+1,L5,s03f23,7376,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 64% góc nhìn bởi #7357(Car), #7365(Car)"
+1,L5,s03f23,7384,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 43 điểm LiDAR (dịch 0.59 m, BEV-IoU=0.56)"
+1,L5,s03f23,7495,Pedestrian,2A202603199,2A202603050,2,E3,chinh,co,T,căn kích thước theo cụm 62 điểm LiDAR (0.68x0.65x1.70 -> 0.77x0.80x1.95)
+1,L5,s04f18,7389,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 415 điểm LiDAR (dịch 0.57 m, BEV-IoU=0.70)"
+1,L5,s04f18,7392,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 215 điểm LiDAR (dịch 0.52 m, BEV-IoU=0.75)"
+1,L5,s04f18,7394,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 277 điểm LiDAR (dịch 0.67 m, BEV-IoU=0.70)"
+1,L5,s04f18,7395,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 688 điểm LiDAR (dịch 0.75 m, BEV-IoU=0.70)"
+1,L5,s04f18,7396,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 40% góc nhìn bởi #7408(Car)
+1,L5,s04f18,7397,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 38% góc nhìn bởi #7395(Car)
+1,L5,s04f18,7399,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 96 điểm LiDAR (dịch 0.60 m, BEV-IoU=0.72)"
+1,L5,s04f18,7401,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 75% góc nhìn bởi #7392(Car), #7394(Car)"
+1,L5,s04f18,7402,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 69% góc nhìn bởi #7395(Car)
+1,L5,s04f18,7403,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 48 điểm LiDAR (dịch 0.70 m, BEV-IoU=0.69)"
+1,L5,s04f18,7404,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 66% góc nhìn bởi #7392(Car)
+1,L5,s04f18,7406,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 53% góc nhìn bởi #7394(Car), #7405(Car)"
+1,L5,s04f18,7407,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 59% góc nhìn bởi #7408(Car)
+1,L5,s04f18,7409,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 43% góc nhìn bởi #7388(Car)
+1,L5,s04f18,7496,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,T,căn kích thước theo cụm 303 điểm LiDAR (1.85x0.72x1.72 -> 1.50x0.90x1.71)
+1,L5,s04f18,7497,Pedestrian,2A202603199,2A202603050,2,E3,chinh,co,T,căn kích thước theo cụm 28 điểm LiDAR (0.68x0.65x1.70 -> 0.90x0.35x1.35)
+1,L5,s05f07,7412,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 807 điểm LiDAR (dịch 0.52 m, BEV-IoU=0.75)"
+1,L5,s05f07,7420,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 82% góc nhìn bởi #7418(Car), #7422(Car)"
+1,L5,s05f07,7422,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 69% góc nhìn bởi #7414(Car)
+1,L5,s05f07,7423,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 59% góc nhìn bởi #7415(Car), #7428(Truck)"
+1,L5,s05f07,7425,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7424(Car)
+1,L5,s05f07,7426,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 98% góc nhìn bởi #7411(Car)
+1,L5,s05f07,7427,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 90 điểm LiDAR (dịch 0.62 m, BEV-IoU=0.63)"
+1,L5,s05f07,7428,Truck,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 1258 điểm LiDAR (4.23x1.80x1.56 -> 4.80x2.31x2.98)
+1,L5,s05f07,7429,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 92% góc nhìn bởi #7421(Car)
+1,L5,s05f56,7431,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 55 điểm LiDAR (dịch 0.51 m, BEV-IoU=0.75)"
+1,L5,s05f56,7432,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 47% góc nhìn bởi #7436(Car)
+1,L5,s05f56,7433,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 536 điểm LiDAR (1.97x0.71x1.83 -> 1.97x1.07x1.83)
+1,L5,s05f56,7433,Cyclist,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7442(Cyclist)
+1,L5,s05f56,7434,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 37% góc nhìn bởi #7435(Car)
+1,L5,s05f56,7435,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 100% góc nhìn bởi #7436(Car), #7443(Cyclist)"
+1,L5,s05f56,7438,Car,2A202603199,2A202603050,2,E7,chinh,co,PL,"căn tâm theo cụm 859 điểm LiDAR (dịch 0.65 m, BEV-IoU=0.66)"
+1,L5,s05f56,7442,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 878 điểm LiDAR (1.88x0.63x1.63 -> 2.50x0.82x1.63)
+1,L5,s05f56,7444,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 75% góc nhìn bởi #7440(Pedestrian)
+1,L5,s05f56,7445,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,bị che 100% góc nhìn bởi #7436(Car)
+1,L5,s05f56,7446,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 134 điểm LiDAR (1.82x0.68x1.84 -> 2.37x0.74x1.84)
+1,L5,s05f56,7448,Cyclist,2A202603199,2A202603050,2,E3,chinh,co,PL,căn kích thước theo cụm 56 điểm LiDAR (1.99x0.77x1.84 -> 1.99x1.10x1.84)
+1,L5,s05f56,7452,Car,2A202603199,2A202603050,2,E8,nhe,co,PL,"bị che 81% góc nhìn bởi #7432(Car), #7437(Car)"
+1,L5,s05f56,7498,Truck,2A202603199,2A202603050,2,E7,chinh,co,T,"căn tâm theo cụm 857 điểm LiDAR (dịch 1.23 m, BEV-IoU=0.56)"
+1,L5,s01f43,7290,Car,2A202603199,2A202603166,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (86deg->266deg) khớp các xe cùng làn #7284, #7288"
+1,L5,s04f18,7400,Car,2A202603199,2A202603166,3,E1,nang,co,PL,"K2 đảo ngược đầu 180deg (270deg->90deg) khớp các xe cùng làn #7389, #7405"
