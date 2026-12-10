@@ -1,0 +1,14 @@
+{
+  "status": "hash_frozen_before_human_QC",
+  "sha256": {
+    "r2_L1_K2.csv": "1ed8c8086bb0d0035eeb6ae2d6dd9cb01ddd8422db9a9c09112da067364089b6",
+    "r2_L2_K2.csv": "a10fdffde7e38f10c15c7b01d5df291eb6c6566d403e91dceef8b281efa10003",
+    "r2_L3_K2.csv": "234170da43de8ac778a0481e85a7c0f7c31ae9964f554bac883a754087d83cdb",
+    "r2_L4_K2.csv": "7973d12ce32e916a27fa40ada28a01b4e186190ec117865defd4d428b88a00ff",
+    "r2_L5_K2.csv": "17c8e5bb94ee3af61c4f84d8259fe95603a2936695b7f0ca09c1a220fdccc897",
+    "guideline_v1.md": "d4c86605e1bb87d44304bb349a0eba88365ef7508517f4d428b8f8ceba74a8d9",
+    "schedule_r2.csv": "693ad98e44f72e9efe439ce07e1a643dc13815299341c172d71434f087cecad1"
+  },
+  "seed": 42,
+  "commit": "Resolve with git log -1 --format=%H -- ket-qua/v1_freeze_manifest.json; use that commit for human QC"
+}

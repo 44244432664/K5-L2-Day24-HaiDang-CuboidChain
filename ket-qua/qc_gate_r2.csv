@@ -1,0 +1,16 @@
+lat,stage,task_id,snapshot,flags,status,reason
+L1,T,41,r2_L1_T.csv,132,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L1,K1,41,r2_L1_K1.csv,132,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L1,K2,41,r2_L1_K2.csv,132,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L2,T,42,r2_L2_T.csv,130,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L2,K1,42,r2_L2_K1.csv,130,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L2,K2,42,r2_L2_K2.csv,130,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L3,T,43,r2_L3_T.csv,128,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L3,K1,43,r2_L3_K1.csv,128,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L3,K2,43,r2_L3_K2.csv,128,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L4,T,44,r2_L4_T.csv,118,AI_gate_complete_pending_visual_adjudication,Previously saved stage preserved on resume; flags pending visual adjudication.
+L4,K1,44,r2_L4_K1.csv,119,AI_gate_complete_pending_visual_adjudication,"Flags retained for review; no blanket geometric/class/occlusion correction. Same rule audit at T/K1/K2 is self-check, not independent human inspection."
+L4,K2,44,r2_L4_K2.csv,119,AI_gate_complete_pending_visual_adjudication,"Flags retained for review; no blanket geometric/class/occlusion correction. Same rule audit at T/K1/K2 is self-check, not independent human inspection."
+L5,T,45,r2_L5_T.csv,121,AI_gate_complete_pending_visual_adjudication,"Flags retained for review; no blanket geometric/class/occlusion correction. Same rule audit at T/K1/K2 is self-check, not independent human inspection."
+L5,K1,45,r2_L5_K1.csv,121,AI_gate_complete_pending_visual_adjudication,"Flags retained for review; no blanket geometric/class/occlusion correction. Same rule audit at T/K1/K2 is self-check, not independent human inspection."
+L5,K2,45,r2_L5_K2.csv,121,AI_gate_complete_pending_visual_adjudication,"Flags retained for review; no blanket geometric/class/occlusion correction. Same rule audit at T/K1/K2 is self-check, not independent human inspection."
