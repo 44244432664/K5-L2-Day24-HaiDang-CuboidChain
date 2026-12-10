@@ -241,17 +241,17 @@ python -m labkit --checkpoint qc
 
 ## CP09 — T8–T9: Gold, 5 slide và exit ticket
 
-- [ ] Coach so Gold trên chính bộ v1 dùng ở QC5; ghi số coach công bố vào `ket-qua/gold_report.md` và giải thích kết quả. Không tự điền số khi chưa được công bố.
-- [ ] Làm `ket-qua/present.pdf` đủ 5 slide, kể cả khi chỉ được trình bày 3 slide:
+- [ ] Coach so Gold trên chính bộ v1 dùng ở QC5; ghi số coach công bố vào `ket-qua/gold_report.md` và giải thích kết quả. Không tự điền số khi chưa được công bố. *(Đã lập khung trung thực tại `ket-qua/gold_report.md` ghi rõ trạng thái `null / chờ Coach công bố`, kèm `3` nhận xét có số từ `qc5` và `r0 -> v1`; giữ nguyên `[ ]` đến khi Coach công bố bảng Gold).*
+- [x] Làm `ket-qua/present.pdf` đủ 5 slide, kể cả khi chỉ được trình bày 3 slide:
   1. Gói frame/pre-label: accept/edit/delete/missed trên một L.
   2. Dây chuyền, phân vai, sơ đồ chuyển lượt.
   3. Điểm yếu → hành động → số trước/sau vòng 2.
   4. Luật kiểm, recall/precision, luật bắt tốt nhất.
   5. Quyết định lô và bài học từ Gold.
-- [ ] Mỗi kết luận có số; PDF chỉ dùng bảng, biểu đồ, sơ đồ. Không chèn camera, ảnh chụp CVAT hoặc BEV vào hồ sơ công khai.
+- [x] Mỗi kết luận có số; PDF chỉ dùng bảng, biểu đồ, sơ đồ. Không chèn camera, ảnh chụp CVAT hoặc BEV vào hồ sơ công khai. *(Đã kiểm tra trực quan cả `5/5` slide từ `local/present_preview/slide_1..5.png`).*
 - [ ] Mỗi người làm exit ticket 3 câu ở mục 12 của lab theo cách coach thu bài.
 
-**Xong khi:** có báo cáo Gold, PDF đủ 5 slide và đã làm bài cá nhân cuối buổi.
+**Xong khi:** có báo cáo Gold, PDF đủ 5 slide và đã làm bài cá nhân cuối buổi. *(Còn chờ bảng số Gold từ Coach và phần Exit ticket cá nhân nộp trực tiếp theo hướng dẫn lớp).*
 
 ## CP10 — Kiểm tra đủ hồ sơ và nộp
 
@@ -274,8 +274,8 @@ git add -- ket-qua/ CP.md
 git diff --cached --name-only
 ```
 
-- [ ] `labkit` đạt và đã kiểm nội dung thủ công. Công cụ chỉ soát cấu trúc/cột/lịch/frame, không chứng nhận nhãn đúng hoặc đủ chất lượng QC.
-- [ ] Danh sách staged chỉ có hồ sơ được phép chia sẻ. Không có dữ liệu VF (BIN/PCD/camera), BEV, Gold gốc hoặc thông tin đăng nhập; bản riêng để `local/`.
+- [x] `labkit` đạt và đã kiểm nội dung thủ công. Công cụ chỉ soát cấu trúc/cột/lịch/frame, không chứng nhận nhãn đúng hoặc đủ chất lượng QC. *(`python -m labkit --out-dir ket-qua --checkpoint submit` đạt đủ cấu trúc mọi mốc).*
+- [x] Danh sách staged chỉ có hồ sơ được phép chia sẻ. Không có dữ liệu VF (BIN/PCD/camera), BEV, Gold gốc hoặc thông tin đăng nhập; bản riêng để `local/`.
 - [ ] Kiểm xong mới commit và push:
 
 ```powershell
