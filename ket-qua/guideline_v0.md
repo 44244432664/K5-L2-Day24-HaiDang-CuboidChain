@@ -4,7 +4,7 @@ Phạm vi: tâm vật trong bán kính ngang `sqrt(x²+y²) ≤ 50 m`; đơn v�
 
 | Rule ID | Quy tắc và tiêu chí kiểm |
 | --- | --- |
-| R-NHOM42-01 | **Che khuất:** bật `occluded` khi camera/view xác nhận vật bị vật khác che một phần; giữ đủ kích thước phần suy luận được. Ghi view và phần bị che; không suy ra che khuất chỉ từ số điểm ít. |
+| R-NHOM42-01 | **Che khuất:** bật `occluded` khi camera/view xác nhận vật bị vật khác che một phần, nhưng vẫn còn đủ điểm để xác định vật hoặc còn có thể nội suy; giữ đủ kích thước phần suy luận được. Ghi view và phần bị che; không suy ra che khuất chỉ từ số điểm ít. |
 | R-NHOM42-02 | **Thưa điểm:** thấy ≥20% thể tích vật thì gán; mức 15–20% hoặc thấp hơn cần camera rõ/hình dạng nhận ra được và ghi bằng chứng. Nếu không đủ cơ sở, ghi ca chờ phân xử, không tạo hộp chỉ để đủ số. Ngưỡng 20% là cách nhóm vận dụng khoảng 15–20% của guideline Day 14. |
 | R-NHOM42-03 | **Hướng đầu:** đối chiếu camera, căn +X hộp về đầu xe/hướng mặt người; sai số yaw mục tiêu ≤30°. Sai >30° đến 90°: E1 chính; >90°: E1 nặng. Không tự lật đầu chỉ theo trục dài của cụm điểm. |
 | R-NHOM42-04 | **Đáy:** `z_bottom = z − h/2`; đo nền ngay cạnh vật ở Side/Front. Mục tiêu sai số ≤0,20 m; >0,30 m ghi E2 chính. Khoảng >0,20–0,30 m cần chỉnh/ghi chú, không đánh đồng ngưỡng mục tiêu với ngưỡng mã lỗi. |
