@@ -13,17 +13,17 @@
   ],
   "audit_so_duoc": 431,
   "audit_ngoai_mau": {},
-  "co": 965,
-  "khop": 74,
-  "recall": 0.172,
-  "precision_toi_thieu": 0.077,
+  "co": 1273,
+  "khop": 76,
+  "recall": 0.176,
+  "precision_toi_thieu": 0.06,
   "theo_ma_loi": {
     "E1": {
       "audit": 16,
-      "co": 57,
-      "khop": 2,
-      "recall": 0.125,
-      "precision_toi_thieu": 0.035
+      "co": 39,
+      "khop": 1,
+      "recall": 0.062,
+      "precision_toi_thieu": 0.026
     },
     "E2": {
       "audit": 0,
@@ -41,58 +41,53 @@
     },
     "E4": {
       "audit": 2,
-      "co": 2,
+      "co": 0,
       "khop": 0,
       "recall": 0.0,
-      "precision_toi_thieu": 0.0
+      "precision_toi_thieu": null
     },
     "E6": {
       "audit": 0,
-      "co": 29,
+      "co": 46,
       "khop": 0,
       "recall": null,
       "precision_toi_thieu": 0.0
     },
     "E7": {
       "audit": 70,
-      "co": 592,
-      "khop": 62,
-      "recall": 0.886,
-      "precision_toi_thieu": 0.105
+      "co": 920,
+      "khop": 67,
+      "recall": 0.957,
+      "precision_toi_thieu": 0.073
     },
     "E8": {
       "audit": 248,
-      "co": 17,
-      "khop": 2,
-      "recall": 0.008,
-      "precision_toi_thieu": 0.118
+      "co": 0,
+      "khop": 0,
+      "recall": 0.0,
+      "precision_toi_thieu": null
     }
   },
   "theo_luat": {
     "R_AXIS": {
-      "co": 57,
-      "khop": 2,
-      "precision_toi_thieu": 0.035
+      "co": 39,
+      "khop": 1,
+      "precision_toi_thieu": 0.026
     },
     "R_CENTER": {
-      "co": 592,
-      "khop": 62,
-      "precision_toi_thieu": 0.105
-    },
-    "R_CLASS_SHAPE": {
-      "co": 2,
-      "khop": 0,
-      "precision_toi_thieu": 0.0
+      "co": 920,
+      "khop": 67,
+      "precision_toi_thieu": 0.073
     },
     "R_DAY": {
       "co": 260,
       "khop": 0,
       "precision_toi_thieu": 0.0
     },
-    "R_OVERLAP": {
+    "R_GROUND_ONLY": {
       "co": 17,
-      "khop": 2,
-      "precision_toi_thieu": 0.118
+      "khop": 0,
+      "precision_toi_thieu": 0.0
     },
     "R_PTS": {
       "co": 29,

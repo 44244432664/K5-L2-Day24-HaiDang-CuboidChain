@@ -1,0 +1,124 @@
+{
+  "source_hashes": {
+    "r0_L1.csv": "6d2247eec519bdde3885bc337fe02ff5e0d24da5a5ed74f88fc18c2d0c5ef509",
+    "r0_L2.csv": "cad68e63adabf5b08007e724dbe573685604c557edc4ef3d8d4ab70cbdc2401a",
+    "r0_L3.csv": "35c9dcabfc8a45677cfd3ebeeb7226e9c3af8e913431d668a06ef8e23bd04865",
+    "r0_L4.csv": "b09631f754d33ea699e64529345cef3ec87520b6843d7e625bccdc83195fd91d",
+    "r0_L5.csv": "8b4a0e6d63122b071da418744f8f5ee5c2012709fcd94df2069d8474b16392dd",
+    "r1_L1_K1.csv": "c1e15ae86f0ae8d74b7f74e43ccde0b8f806199cd7261cf7569949568a0c9a2c",
+    "r1_L1_K2.csv": "6294145868fdbdc1cad14d1acb19b2842788261a540f959c50218e782bb1ddd3",
+    "r1_L1_T.csv": "e06f570abc5677d1b983c9771dadd2225bbb28cf2c0e5b2ebe40b57dc89b0acd",
+    "r1_L2_K1.csv": "28463d443c8abed47a5b02ff031a8c0fc2e070dc44bcc961c3afd41024464bd6",
+    "r1_L2_K2.csv": "93c835bf30ac5d4ca022ddccb6cdfaa1b75fb272ab1c273c1b13093b249d471d",
+    "r1_L2_T.csv": "b3696f82d4fcaec6ffe2659315d1f454b3acfd30117f8f6d8ca9618186d7fa02",
+    "r1_L3_K1.csv": "85588292b808a775c95455d97b7a85cf62881d564ae4d1c3eec12dac6c99b85c",
+    "r1_L3_K2.csv": "187ab99841ad8f0477fd9ce4308e04c002640a3abf591113b81ac1302601a0b1",
+    "r1_L3_T.csv": "580133bb8f4e3b5a7901b6230b536771f95a87f3cb67c0d2fda13fa5ff11c4ad",
+    "r1_L4_K1.csv": "36d4b45b4ea8849e76d6ddc38d732dac67d4845edd1a60114fd07539c161e0b2",
+    "r1_L4_K2.csv": "e17662e298691c01c1395fc664a54b3dd7668474152400cf8646a2ac1c7a80c8",
+    "r1_L4_T.csv": "179e736f09e11c915c44df593edb6689875e0c65bff732b74ac52a2a10e19cb7",
+    "r1_L5_K1.csv": "9d92c38a2f1499a098f2931a685f4b1ae235c0391c1fa4db3bdb62ec6921e3e6",
+    "r1_L5_K2.csv": "e7dfea5e32ea4afd188d54cb74cd82bc80470955ade6aabc932c46442f788ebb",
+    "r1_L5_T.csv": "eb016d7e21814b71c247f5c4fb2c82edb2d9dd94943dd5bbeb30bb05aa785e2c"
+  },
+  "data_manifest_matched_frames": 30,
+  "audit_rows": 431,
+  "audit_issues": [],
+  "audit_changes": {
+    "E8/changed": 248,
+    "E7/changed": 70,
+    "E3/changed": 95,
+    "E4/changed": 2,
+    "E1/changed": 16
+  },
+  "costs": {
+    "L1": {
+      "r0": 194,
+      "r1": 163,
+      "kept": 109,
+      "edited": 34,
+      "deleted": 51,
+      "added": 20,
+      "cost": 52.3,
+      "in50": 162
+    },
+    "L2": {
+      "r0": 208,
+      "r1": 157,
+      "kept": 119,
+      "edited": 31,
+      "deleted": 58,
+      "added": 7,
+      "cost": 39.9,
+      "in50": 157
+    },
+    "L3": {
+      "r0": 163,
+      "r1": 140,
+      "kept": 111,
+      "edited": 27,
+      "deleted": 25,
+      "added": 2,
+      "cost": 23.0,
+      "in50": 140
+    },
+    "L4": {
+      "r0": 150,
+      "r1": 128,
+      "kept": 91,
+      "edited": 26,
+      "deleted": 33,
+      "added": 11,
+      "cost": 33.9,
+      "in50": 128
+    },
+    "L5": {
+      "r0": 185,
+      "r1": 143,
+      "kept": 100,
+      "edited": 33,
+      "deleted": 52,
+      "added": 10,
+      "cost": 42.1,
+      "in50": 143
+    }
+  },
+  "current_flags": 629,
+  "review_cases": 612,
+  "priorities": {
+    "P0": 41,
+    "P1": 226,
+    "P2": 345
+  },
+  "draft_z_changes": 0,
+  "qc_preview_boxes": 60,
+  "qc_preview_hard": 13,
+  "day13_reference_comparisons": 18,
+  "day13_reference_status": {
+    "matched_reference_only": 14,
+    "class_conflict_review": 3,
+    "missing_candidate_not_confirmed_E5": 1
+  },
+  "official_round2_completed": false,
+  "gold_available": false,
+  "round2_update": {
+    "cvat_tasks": [
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "snapshots": 15,
+    "boxes": 732,
+    "boxes_in_50m": 731,
+    "human_review_pending": 127,
+    "frame_scans_pending": 5,
+    "model_images": 210,
+    "decision": "Hold",
+    "gold_available": false,
+    "coach_approved_CR": 0,
+    "AI_stage_exports_complete": true,
+    "human_quality_review_complete": false
+  }
+}

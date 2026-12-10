@@ -1,0 +1,401 @@
+review_id,lat,frame,box_id,cls,qc_reviewer,model,status,support,conflicts,geometry_verified,occlusion_verified
+RV-0387,L4,s01f33,7133,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8689684867858887, ""iou"": 0.74}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8873743414878845, ""iou"": 0.843}]",[],no,no
+RV-0389,L4,s01f33,7136,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0391,L4,s01f33,7139,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0392,L4,s01f33,7141,Cyclist,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0393,L4,s01f33,7142,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0396,L4,s01f33,7152,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0400,L4,s02f21,7166,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8504377007484436, ""iou"": 0.857}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8076125979423523, ""iou"": 0.881}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.5219021439552307, ""iou"": 0.685}]",[],no,no
+RV-0403,L4,s02f21,7169,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7317209243774414, ""iou"": 0.764}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8403054475784302, ""iou"": 0.684}]",[],no,no
+RV-0404,L4,s02f21,7170,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.6223421096801758, ""iou"": 0.586}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8917121291160583, ""iou"": 0.835}]",[],no,no
+RV-0405,L4,s02f21,7171,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5945022702217102, ""iou"": 0.304}]",[],no,no
+RV-0406,L4,s02f21,7172,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.2938133180141449, ""iou"": 0.408}]",[],no,no
+RV-0407,L4,s02f21,7173,Cyclist,2A202603050,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.8403847813606262, ""iou"": 0.27}, {""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.7645343542098999, ""iou"": 0.302}]",no,no
+RV-0408,L4,s02f21,7174,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0409,L4,s02f21,7175,Cyclist,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0410,L4,s02f21,7177,Cyclist,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0413,L4,s02f21,7182,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0414,L4,s02f21,7186,Pedestrian,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""person"", ""confidence"": 0.545721709728241, ""iou"": 0.43}, {""cam"": ""cam03"", ""label"": ""person"", ""confidence"": 0.7791624069213867, ""iou"": 0.488}, {""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.38504064083099365, ""iou"": 0.518}]",[],no,no
+RV-0416,L4,s02f21,7189,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0418,L4,s02f21,7486,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.717826783657074, ""iou"": 0.563}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.6223421096801758, ""iou"": 0.268}]",[],no,no
+RV-0419,L4,s02f21,7487,Pedestrian,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""person"", ""confidence"": 0.6272566914558411, ""iou"": 0.672}]",[],no,no
+RV-0420,L4,s03f11,7194,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.933971107006073, ""iou"": 0.598}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9246635437011719, ""iou"": 0.881}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.9223760366439819, ""iou"": 0.651}]",[],no,no
+RV-0421,L4,s03f11,7195,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.9519134759902954, ""iou"": 0.572}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.9548348784446716, ""iou"": 0.632}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.9405896067619324, ""iou"": 0.706}]",[],no,no
+RV-0423,L4,s03f11,7197,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.882651150226593, ""iou"": 0.408}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8369882702827454, ""iou"": 0.676}]",[],no,no
+RV-0425,L4,s03f11,7199,Truck,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.7414806485176086, ""iou"": 0.68}]","[{""cam"": ""cam01"", ""label"": ""bus"", ""confidence"": 0.7678437232971191, ""iou"": 0.668}, {""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.2679823040962219, ""iou"": 0.673}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.6707098484039307, ""iou"": 0.638}]",no,no
+RV-0426,L4,s03f11,7200,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.9268778562545776, ""iou"": 0.724}]",[],no,no
+RV-0427,L4,s03f11,7201,Car,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.46205681562423706, ""iou"": 0.353}]","[{""cam"": ""cam01"", ""label"": ""bus"", ""confidence"": 0.283974289894104, ""iou"": 0.254}, {""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.6186937689781189, ""iou"": 0.278}]",no,no
+RV-0428,L4,s03f11,7202,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0429,L4,s03f11,7203,Cyclist,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0430,L4,s03f11,7204,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0431,L4,s03f11,7205,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0432,L4,s03f11,7206,Truck,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.6186937689781189, ""iou"": 0.614}]","[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5466614365577698, ""iou"": 0.364}, {""cam"": ""cam01"", ""label"": ""bus"", ""confidence"": 0.283974289894104, ""iou"": 0.57}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.33389127254486084, ""iou"": 0.341}]",no,no
+RV-0433,L4,s03f11,7207,Truck,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam09"", ""label"": ""truck"", ""confidence"": 0.41900959610939026, ""iou"": 0.833}]","[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.690511167049408, ""iou"": 0.709}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.3136492371559143, ""iou"": 0.834}]",no,no
+RV-0434,L4,s03f11,7208,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0435,L4,s03f11,7209,Cyclist,2A202603050,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam03"", ""label"": ""person"", ""confidence"": 0.48685353994369507, ""iou"": 0.313}]",no,no
+RV-0436,L4,s03f11,7212,Car,2A202603050,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam03"", ""label"": ""person"", ""confidence"": 0.590315043926239, ""iou"": 0.333}]",no,no
+RV-0437,L4,s03f11,7214,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0439,L4,s04f00,7220,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8907439708709717, ""iou"": 0.814}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8709298372268677, ""iou"": 0.551}]",[],no,no
+RV-0440,L4,s04f00,7221,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8246471881866455, ""iou"": 0.862}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.828579843044281, ""iou"": 0.776}]",[],no,no
+RV-0441,L4,s04f00,7222,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8907439708709717, ""iou"": 0.271}, {""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.7895094156265259, ""iou"": 0.584}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.819930911064148, ""iou"": 0.327}]",[],no,no
+RV-0442,L4,s04f00,7223,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8311691880226135, ""iou"": 0.861}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8649706244468689, ""iou"": 0.789}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.7397717833518982, ""iou"": 0.514}]",[],no,no
+RV-0443,L4,s04f00,7224,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8448314070701599, ""iou"": 0.858}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.8946419954299927, ""iou"": 0.82}]",[],no,no
+RV-0445,L4,s04f00,7226,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7805033922195435, ""iou"": 0.632}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8544135093688965, ""iou"": 0.582}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.7625605463981628, ""iou"": 0.749}]",[],no,no
+RV-0447,L4,s04f00,7228,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.7895094156265259, ""iou"": 0.468}, {""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5979740619659424, ""iou"": 0.442}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.819930911064148, ""iou"": 0.452}]",[],no,no
+RV-0449,L4,s04f00,7230,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.9345365762710571, ""iou"": 0.743}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.9433377981185913, ""iou"": 0.811}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.9602389335632324, ""iou"": 0.694}]",[],no,no
+RV-0451,L4,s04f00,7232,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0452,L4,s04f00,7233,Pedestrian,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""person"", ""confidence"": 0.3443566560745239, ""iou"": 0.375}]",[],no,no
+RV-0453,L4,s04f00,7234,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0455,L4,s04f00,7236,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0456,L4,s04f00,7237,Cyclist,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0458,L4,s04f00,7239,Pedestrian,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0459,L4,s04f00,7240,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0460,L4,s04f00,7490,Pedestrian,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.795109748840332, ""iou"": 0.783}]",[],no,no
+RV-0461,L4,s04f53,7242,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8942151069641113, ""iou"": 0.67}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9354538917541504, ""iou"": 0.725}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8986627459526062, ""iou"": 0.717}]",[],no,no
+RV-0466,L4,s04f53,7247,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8942151069641113, ""iou"": 0.365}, {""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.486782044172287, ""iou"": 0.344}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9354538917541504, ""iou"": 0.377}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.5983827710151672, ""iou"": 0.268}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.6640943288803101, ""iou"": 0.485}]",[],no,no
+RV-0469,L4,s04f53,7251,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0470,L4,s04f53,7253,Car,2A202603050,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.5484916567802429, ""iou"": 0.264}]",no,no
+RV-0471,L4,s05f42,7257,Car,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.7852171063423157, ""iou"": 0.683}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.912423312664032, ""iou"": 0.752}]","[{""cam"": ""cam05"", ""label"": ""truck"", ""confidence"": 0.5490314960479736, ""iou"": 0.394}]",no,no
+RV-0472,L4,s05f42,7258,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.885226845741272, ""iou"": 0.825}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9150659441947937, ""iou"": 0.779}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.7517924904823303, ""iou"": 0.338}]",[],no,no
+RV-0473,L4,s05f42,7259,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.9502033591270447, ""iou"": 0.673}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.9329595565795898, ""iou"": 0.727}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.897588312625885, ""iou"": 0.622}]",[],no,no
+RV-0474,L4,s05f42,7260,Car,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.47714945673942566, ""iou"": 0.528}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.5278690457344055, ""iou"": 0.642}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.930324137210846, ""iou"": 0.724}]","[{""cam"": ""cam05"", ""label"": ""truck"", ""confidence"": 0.6854181289672852, ""iou"": 0.528}, {""cam"": ""cam06"", ""label"": ""truck"", ""confidence"": 0.6921272873878479, ""iou"": 0.641}]",no,no
+RV-0475,L4,s05f42,7261,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0476,L4,s05f42,7262,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.7347762584686279, ""iou"": 0.806}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.849615216255188, ""iou"": 0.784}]",[],no,no
+RV-0477,L4,s05f42,7263,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.4968791604042053, ""iou"": 0.512}]",[],no,no
+RV-0478,L4,s05f42,7264,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0479,L4,s05f42,7265,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0480,L4,s05f42,7266,Car,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.3907221555709839, ""iou"": 0.679}]","[{""cam"": ""cam01"", ""label"": ""truck"", ""confidence"": 0.3008645176887512, ""iou"": 0.467}]",no,no
+RV-0481,L4,s05f42,7267,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0482,L4,s05f42,7268,Cyclist,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0483,L4,s05f42,7269,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0484,L4,s05f42,7270,Cyclist,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0485,L4,s05f42,7271,Car,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5916213989257812, ""iou"": 0.567}]",[],no,no
+RV-0486,L4,s05f42,7272,Car,2A202603050,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.3858690559864044, ""iou"": 0.309}, {""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.33017227053642273, ""iou"": 0.265}]",no,no
+RV-0487,L4,s05f42,7273,Car,2A202603050,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam01"", ""label"": ""truck"", ""confidence"": 0.5663436651229858, ""iou"": 0.262}, {""cam"": ""cam07"", ""label"": ""bus"", ""confidence"": 0.5074321627616882, ""iou"": 0.336}]",no,no
+RV-0488,L4,s05f42,7274,Truck,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""truck"", ""confidence"": 0.7987368106842041, ""iou"": 0.66}, {""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.6716691255569458, ""iou"": 0.346}, {""cam"": ""cam06"", ""label"": ""truck"", ""confidence"": 0.6239892840385437, ""iou"": 0.701}]",[],no,no
+RV-0489,L4,s05f42,7276,Truck,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""truck"", ""confidence"": 0.6390242576599121, ""iou"": 0.853}, {""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.667390763759613, ""iou"": 0.871}, {""cam"": ""cam07"", ""label"": ""truck"", ""confidence"": 0.5717794299125671, ""iou"": 0.776}]",[],no,no
+RV-0490,L4,s05f42,7278,Truck,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0491,L4,s05f42,7279,Car,2A202603050,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0492,L4,s05f42,7280,Car,2A202603050,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam05"", ""label"": ""person"", ""confidence"": 0.40031495690345764, ""iou"": 0.3}]",no,no
+RV-0493,L4,s05f42,7492,Pedestrian,2A202603050,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.5942294001579285, ""iou"": 0.509}]",[],no,no
+RV-REF-BUS,L4,s05f42,draft_day13_s05f42_3,Bus,2A202603050,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam09"", ""label"": ""bus"", ""confidence"": 0.7497793436050415, ""iou"": 0.71}]","[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.7852171063423157, ""iou"": 0.337}, {""cam"": ""cam05"", ""label"": ""truck"", ""confidence"": 0.5490314960479736, ""iou"": 0.713}]",no,no
+RV-0495,L5,s01f43,7283,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8855758905410767, ""iou"": 0.847}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9097084403038025, ""iou"": 0.854}]",[],no,no
+RV-0497,L5,s01f43,7285,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.5083574652671814, ""iou"": 0.443}]",[],no,no
+RV-0500,L5,s01f43,7288,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8569953441619873, ""iou"": 0.379}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8890656232833862, ""iou"": 0.365}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.79836106300354, ""iou"": 0.448}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.6267305612564087, ""iou"": 0.529}]",[],no,no
+RV-0501,L5,s01f43,7289,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.6201483607292175, ""iou"": 0.741}]",[],no,no
+RV-0502,L5,s01f43,7290,Car,2A202603166,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.3020419478416443, ""iou"": 0.539}]","[{""cam"": ""cam01"", ""label"": ""bus"", ""confidence"": 0.2889387011528015, ""iou"": 0.419}, {""cam"": ""cam03"", ""label"": ""bus"", ""confidence"": 0.5750262141227722, ""iou"": 0.525}, {""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.44127604365348816, ""iou"": 0.528}]",no,no
+RV-0503,L5,s01f43,7291,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0504,L5,s01f43,7292,Pedestrian,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0505,L5,s01f43,7296,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0507,L5,s01f43,7298,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0508,L5,s01f43,7299,Cyclist,2A202603166,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam03"", ""label"": ""person"", ""confidence"": 0.5491389632225037, ""iou"": 0.284}]",no,no
+RV-0509,L5,s01f43,7300,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0510,L5,s01f43,7301,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0512,L5,s01f43,7304,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0513,L5,s01f43,7305,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0515,L5,s01f43,7312,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0516,L5,s01f43,7313,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0517,L5,s01f43,7314,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0518,L5,s01f43,7315,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0520,L5,s02f39,7317,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.746024489402771, ""iou"": 0.828}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8806366324424744, ""iou"": 0.869}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.39845994114875793, ""iou"": 0.286}]",[],no,no
+RV-0525,L5,s02f39,7322,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8740161657333374, ""iou"": 0.295}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.7880215048789978, ""iou"": 0.67}]",[],no,no
+RV-0526,L5,s02f39,7323,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0528,L5,s02f39,7326,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0529,L5,s02f39,7327,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0530,L5,s02f39,7328,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0531,L5,s02f39,7330,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0533,L5,s02f39,7332,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0534,L5,s02f39,7334,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0535,L5,s02f39,7346,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0537,L5,s02f39,7494,Pedestrian,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.547995388507843, ""iou"": 0.307}, {""cam"": ""cam09"", ""label"": ""person"", ""confidence"": 0.5841377377510071, ""iou"": 0.685}]",[],no,no
+RV-0539,L5,s03f23,7357,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.7995886206626892, ""iou"": 0.421}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.800861656665802, ""iou"": 0.37}]",[],no,no
+RV-0540,L5,s03f23,7358,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5445972681045532, ""iou"": 0.706}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.6459077596664429, ""iou"": 0.792}]",[],no,no
+RV-0544,L5,s03f23,7362,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0545,L5,s03f23,7363,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.29104936122894287, ""iou"": 0.485}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.6553265452384949, ""iou"": 0.619}]",[],no,no
+RV-0546,L5,s03f23,7364,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0547,L5,s03f23,7365,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0548,L5,s03f23,7366,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0549,L5,s03f23,7367,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.5659554600715637, ""iou"": 0.72}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.5201762318611145, ""iou"": 0.528}]",[],no,no
+RV-0550,L5,s03f23,7368,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0552,L5,s03f23,7370,Pedestrian,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0553,L5,s03f23,7371,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0554,L5,s03f23,7374,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0556,L5,s03f23,7376,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0557,L5,s03f23,7381,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0567,L5,s04f18,7396,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.7382968664169312, ""iou"": 0.858}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8305822014808655, ""iou"": 0.827}]",[],no,no
+RV-0568,L5,s04f18,7397,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8142564296722412, ""iou"": 0.777}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.820975661277771, ""iou"": 0.859}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.4283865988254547, ""iou"": 0.265}]",[],no,no
+RV-0571,L5,s04f18,7400,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8915827870368958, ""iou"": 0.745}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.6965996623039246, ""iou"": 0.881}]",[],no,no
+RV-0572,L5,s04f18,7401,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5107772350311279, ""iou"": 0.785}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.826668918132782, ""iou"": 0.78}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.6466042995452881, ""iou"": 0.766}]",[],no,no
+RV-0573,L5,s04f18,7402,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.581473708152771, ""iou"": 0.548}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7353808283805847, ""iou"": 0.449}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.7732052803039551, ""iou"": 0.605}]",[],no,no
+RV-0575,L5,s04f18,7404,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.39790070056915283, ""iou"": 0.581}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8876961469650269, ""iou"": 0.298}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.6670348048210144, ""iou"": 0.529}]",[],no,no
+RV-0577,L5,s04f18,7406,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5923272371292114, ""iou"": 0.553}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.6431170105934143, ""iou"": 0.545}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.47383081912994385, ""iou"": 0.265}]",[],no,no
+RV-0578,L5,s04f18,7407,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.5801248550415039, ""iou"": 0.542}]",[],no,no
+RV-0580,L5,s04f18,7409,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0581,L5,s05f07,7411,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8341777324676514, ""iou"": 0.866}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9063892364501953, ""iou"": 0.87}]",[],no,no
+RV-0582,L5,s05f07,7412,Car,2A202603166,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7592165470123291, ""iou"": 0.746}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9022316336631775, ""iou"": 0.727}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.49249279499053955, ""iou"": 0.694}]","[{""cam"": ""cam07"", ""label"": ""truck"", ""confidence"": 0.5832218527793884, ""iou"": 0.707}]",no,no
+RV-0583,L5,s05f07,7413,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.9101262092590332, ""iou"": 0.828}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.8680734038352966, ""iou"": 0.76}]",[],no,no
+RV-0584,L5,s05f07,7414,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7262784838676453, ""iou"": 0.438}]",[],no,no
+RV-0585,L5,s05f07,7415,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.8627156019210815, ""iou"": 0.762}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.9081398844718933, ""iou"": 0.849}]",[],no,no
+RV-0586,L5,s05f07,7416,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8152080178260803, ""iou"": 0.871}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8697203993797302, ""iou"": 0.755}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.6655619144439697, ""iou"": 0.775}]",[],no,no
+RV-0587,L5,s05f07,7417,Car,2A202603166,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.34641993045806885, ""iou"": 0.657}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.5486534237861633, ""iou"": 0.701}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.3466494679450989, ""iou"": 0.437}]","[{""cam"": ""cam01"", ""label"": ""bus"", ""confidence"": 0.31972530484199524, ""iou"": 0.327}, {""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.343857079744339, ""iou"": 0.701}]",no,no
+RV-0588,L5,s05f07,7418,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8992241024971008, ""iou"": 0.693}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.9090413451194763, ""iou"": 0.82}]",[],no,no
+RV-0589,L5,s05f07,7419,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7757613062858582, ""iou"": 0.834}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8354260921478271, ""iou"": 0.853}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.7725765705108643, ""iou"": 0.743}]",[],no,no
+RV-0590,L5,s05f07,7420,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.6224440932273865, ""iou"": 0.718}]",[],no,no
+RV-0591,L5,s05f07,7421,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.9527845978736877, ""iou"": 0.582}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.9463993906974792, ""iou"": 0.583}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.9345253705978394, ""iou"": 0.751}]",[],no,no
+RV-0592,L5,s05f07,7422,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.6033874154090881, ""iou"": 0.392}]",[],no,no
+RV-0593,L5,s05f07,7423,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.6614577174186707, ""iou"": 0.653}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7994049191474915, ""iou"": 0.622}]",[],no,no
+RV-0594,L5,s05f07,7424,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.6746814250946045, ""iou"": 0.361}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.8919693827629089, ""iou"": 0.769}]",[],no,no
+RV-0595,L5,s05f07,7425,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0596,L5,s05f07,7426,Car,2A202603166,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8341777324676514, ""iou"": 0.337}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9063892364501953, ""iou"": 0.313}]",[],no,no
+RV-0597,L5,s05f07,7427,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0598,L5,s05f07,7429,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0600,L5,s05f56,7432,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0601,L5,s05f56,7433,Cyclist,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0602,L5,s05f56,7434,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0603,L5,s05f56,7435,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0605,L5,s05f56,7437,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0607,L5,s05f56,7444,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0608,L5,s05f56,7445,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0610,L5,s05f56,7449,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0611,L5,s05f56,7452,Car,2A202603166,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0612,L5,s05f56,7498,Truck,2A202603166,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.7753862738609314, ""iou"": 0.775}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8041031360626221, ""iou"": 0.845}]",no,no
+RV-0002,L1,s01f01,6568,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7570633888244629, ""iou"": 0.837}]",[],no,no
+RV-0003,L1,s01f01,6569,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.30271849036216736, ""iou"": 0.458}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7549546957015991, ""iou"": 0.805}]",[],no,no
+RV-0004,L1,s01f01,6570,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7447965145111084, ""iou"": 0.828}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.6231896877288818, ""iou"": 0.874}]",[],no,no
+RV-0008,L1,s01f01,6574,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.8711025714874268, ""iou"": 0.92}]",[],no,no
+RV-0012,L1,s01f01,6578,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5172198414802551, ""iou"": 0.614}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.5529162287712097, ""iou"": 0.399}]",[],no,no
+RV-0013,L1,s01f01,6579,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8026624917984009, ""iou"": 0.752}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.6846922039985657, ""iou"": 0.56}]",[],no,no
+RV-0015,L1,s01f01,6581,Truck,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam06"", ""label"": ""truck"", ""confidence"": 0.268654465675354, ""iou"": 0.671}]",[],no,no
+RV-0017,L1,s01f01,6583,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0019,L1,s01f01,6585,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7549546957015991, ""iou"": 0.31}]",[],no,no
+RV-0021,L1,s01f01,6588,Car,2A202603171,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam06"", ""label"": ""person"", ""confidence"": 0.3697401285171509, ""iou"": 0.443}]",no,no
+RV-0022,L1,s01f01,7468,Truck,2A202603171,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam05"", ""label"": ""truck"", ""confidence"": 0.5302920937538147, ""iou"": 0.705}]","[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.4933435320854187, ""iou"": 0.755}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.766304075717926, ""iou"": 0.799}]",no,no
+RV-0025,L1,s01f52,6594,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8454699516296387, ""iou"": 0.658}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.853488028049469, ""iou"": 0.651}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.2838593125343323, ""iou"": 0.415}]",[],no,no
+RV-0028,L1,s01f52,6597,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8661311864852905, ""iou"": 0.904}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7897749543190002, ""iou"": 0.71}]",[],no,no
+RV-0029,L1,s01f52,6598,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8454699516296387, ""iou"": 0.336}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.853488028049469, ""iou"": 0.354}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7307806015014648, ""iou"": 0.516}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.2838593125343323, ""iou"": 0.607}]",[],no,no
+RV-0031,L1,s01f52,6601,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0032,L1,s01f52,6602,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0033,L1,s01f52,6603,Truck,2A202603171,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam03"", ""label"": ""bus"", ""confidence"": 0.6979674696922302, ""iou"": 0.668}]",no,no
+RV-0034,L1,s01f52,6605,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0035,L1,s01f52,6606,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0036,L1,s01f52,6608,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0037,L1,s01f52,6610,Cyclist,2A202603171,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.6930153965950012, ""iou"": 0.348}]",no,no
+RV-0038,L1,s01f52,6611,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0039,L1,s01f52,6612,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0040,L1,s01f52,6615,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0041,L1,s01f52,6620,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8081840872764587, ""iou"": 0.261}]",[],no,no
+RV-0042,L1,s01f52,6621,Truck,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0043,L1,s01f52,6624,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0044,L1,s01f52,6626,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0045,L1,s01f52,7472,Cyclist,2A202603171,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam01"", ""label"": ""person"", ""confidence"": 0.2594524025917053, ""iou"": 0.637}, {""cam"": ""cam03"", ""label"": ""person"", ""confidence"": 0.7441824078559875, ""iou"": 0.692}]",no,no
+RV-0047,L1,s02f46,6629,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.903306782245636, ""iou"": 0.762}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9258660078048706, ""iou"": 0.73}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.660502016544342, ""iou"": 0.547}]",[],no,no
+RV-0052,L1,s02f46,6635,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0053,L1,s02f46,6636,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0054,L1,s02f46,6638,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0057,L1,s02f46,6642,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0059,L1,s02f46,6644,Pedestrian,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0060,L1,s02f46,6645,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0061,L1,s02f46,6646,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0062,L1,s02f46,6647,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0063,L1,s02f46,6648,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5999304056167603, ""iou"": 0.307}, {""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5235506892204285, ""iou"": 0.594}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.48702481389045715, ""iou"": 0.559}]",[],no,no
+RV-0064,L1,s02f46,6649,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0065,L1,s02f46,6650,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0066,L1,s02f46,6662,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0069,L1,s03f33,6672,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0071,L1,s03f33,6675,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0072,L1,s03f33,6676,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0073,L1,s03f33,6677,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0074,L1,s03f33,6678,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0075,L1,s03f33,6679,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0077,L1,s03f33,6682,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0078,L1,s03f33,6683,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0080,L1,s03f33,6685,Pedestrian,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0081,L1,s03f33,6686,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0082,L1,s03f33,6698,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0083,L1,s03f33,6702,Bus,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""bus"", ""confidence"": 0.6091602444648743, ""iou"": 0.352}, {""cam"": ""cam09"", ""label"": ""bus"", ""confidence"": 0.5744675397872925, ""iou"": 0.457}]",[],no,no
+RV-0095,L1,s04f23,6714,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5700777769088745, ""iou"": 0.627}, {""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.35369324684143066, ""iou"": 0.28}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8772798776626587, ""iou"": 0.266}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.6856422424316406, ""iou"": 0.482}]",[],no,no
+RV-0099,L1,s04f23,6718,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.4960533380508423, ""iou"": 0.581}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.3940178155899048, ""iou"": 0.744}]",[],no,no
+RV-0103,L1,s04f23,6722,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.3583539128303528, ""iou"": 0.391}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.6920839548110962, ""iou"": 0.456}]",[],no,no
+RV-0104,L1,s04f23,6723,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.716475784778595, ""iou"": 0.38}]",[],no,no
+RV-0105,L1,s04f23,6724,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.9522378444671631, ""iou"": 0.295}, {""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8026610016822815, ""iou"": 0.676}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.9091919660568237, ""iou"": 0.76}]",[],no,no
+RV-0106,L1,s04f23,6725,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.7576266527175903, ""iou"": 0.406}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.764907717704773, ""iou"": 0.312}]",[],no,no
+RV-0108,L1,s04f23,7473,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5395905375480652, ""iou"": 0.375}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7809845209121704, ""iou"": 0.392}]",[],no,no
+RV-0110,L1,s04f23,7476,Pedestrian,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""person"", ""confidence"": 0.6508108377456665, ""iou"": 0.39}]",[],no,no
+RV-0111,L1,s04f23,7477,Cyclist,2A202603171,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.623184323310852, ""iou"": 0.258}, {""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.46878063678741455, ""iou"": 0.468}, {""cam"": ""cam09"", ""label"": ""person"", ""confidence"": 0.5100079774856567, ""iou"": 0.268}]",no,no
+RV-0116,L1,s05f19,6731,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.6616647839546204, ""iou"": 0.459}]",[],no,no
+RV-0118,L1,s05f19,6733,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.3690803050994873, ""iou"": 0.295}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.5878345370292664, ""iou"": 0.407}]",[],no,no
+RV-0119,L1,s05f19,6734,Car,2A202603171,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.4378373324871063, ""iou"": 0.826}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.537617027759552, ""iou"": 0.861}]","[{""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.47598567605018616, ""iou"": 0.847}]",no,no
+RV-0121,L1,s05f19,6736,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8102635145187378, ""iou"": 0.771}]",[],no,no
+RV-0122,L1,s05f19,6738,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0123,L1,s05f19,6739,Car,2A202603171,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7296614050865173, ""iou"": 0.598}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.3207184672355652, ""iou"": 0.368}]",[],no,no
+RV-0125,L1,s05f19,6741,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0126,L1,s05f19,6742,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0127,L1,s05f19,6743,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0128,L1,s05f19,6744,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0129,L1,s05f19,6746,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0130,L1,s05f19,6749,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0132,L1,s05f19,6751,Car,2A202603171,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.6947059035301208, ""iou"": 0.384}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7452042698860168, ""iou"": 0.403}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.5060023665428162, ""iou"": 0.316}]","[{""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.2719159722328186, ""iou"": 0.302}]",no,no
+RV-0133,L1,s05f19,6752,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0134,L1,s05f19,6754,Cyclist,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0135,L1,s05f19,6755,Car,2A202603171,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0139,L2,s01f10,6763,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0142,L2,s01f10,6766,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0143,L2,s01f10,6767,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0144,L2,s01f10,6768,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0145,L2,s01f10,6769,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.7239387035369873, ""iou"": 0.558}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7745426297187805, ""iou"": 0.572}]",[],no,no
+RV-0147,L2,s01f10,6771,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0149,L2,s01f10,6773,Pedestrian,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""person"", ""confidence"": 0.4272310435771942, ""iou"": 0.434}, {""cam"": ""cam03"", ""label"": ""person"", ""confidence"": 0.6789088845252991, ""iou"": 0.554}]",[],no,no
+RV-0150,L2,s01f10,6774,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0151,L2,s01f10,6775,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.3517388701438904, ""iou"": 0.438}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.5955766439437866, ""iou"": 0.332}]",[],no,no
+RV-0152,L2,s01f10,6778,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9480738639831543, ""iou"": 0.481}]",[],no,no
+RV-0153,L2,s01f10,6781,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0154,L2,s01f10,6783,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.306853324174881, ""iou"": 0.254}]",[],no,no
+RV-0155,L2,s01f10,6784,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5954031944274902, ""iou"": 0.576}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.4649558961391449, ""iou"": 0.475}]",[],no,no
+RV-0157,L2,s01f10,6788,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0158,L2,s01f10,6791,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5954031944274902, ""iou"": 0.432}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.4649558961391449, ""iou"": 0.262}]",[],no,no
+RV-0162,L2,s02f01,6798,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5700913071632385, ""iou"": 0.506}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7565832734107971, ""iou"": 0.589}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.5507158637046814, ""iou"": 0.423}]",[],no,no
+RV-0163,L2,s02f01,6799,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.40560370683670044, ""iou"": 0.734}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.40049582719802856, ""iou"": 0.474}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.3441116511821747, ""iou"": 0.789}]",[],no,no
+RV-0165,L2,s02f01,6802,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0167,L2,s02f01,6806,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0168,L2,s02f01,6809,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0169,L2,s02f01,6811,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0171,L2,s02f01,6813,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0172,L2,s02f01,6816,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0174,L2,s02f01,6824,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0180,L2,s02f50,6831,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0181,L2,s02f50,6832,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0184,L2,s02f50,6837,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0185,L2,s02f50,6838,Pedestrian,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0186,L2,s02f50,6839,Pedestrian,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0189,L2,s02f50,6842,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0190,L2,s02f50,6843,Pedestrian,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0191,L2,s02f50,6844,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0192,L2,s02f50,6846,Pedestrian,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0196,L2,s02f50,6861,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.27100270986557007, ""iou"": 0.408}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.331184983253479, ""iou"": 0.413}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8264639377593994, ""iou"": 0.258}]",[],no,no
+RV-0198,L2,s03f48,6875,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8549975752830505, ""iou"": 0.758}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9192755222320557, ""iou"": 0.762}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8654018044471741, ""iou"": 0.813}]",[],no,no
+RV-0201,L2,s03f48,6878,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0203,L2,s03f48,6881,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0204,L2,s03f48,6882,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8549975752830505, ""iou"": 0.259}, {""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.346983939409256, ""iou"": 0.268}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9192755222320557, ""iou"": 0.259}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8654018044471741, ""iou"": 0.422}]",[],no,no
+RV-0205,L2,s03f48,6883,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0206,L2,s03f48,6886,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.346983939409256, ""iou"": 0.278}]",[],no,no
+RV-0207,L2,s03f48,6887,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0209,L2,s03f48,6889,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0210,L2,s03f48,6891,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0211,L2,s03f48,6894,Car,2A202603190,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam01"", ""label"": ""person"", ""confidence"": 0.5024139881134033, ""iou"": 0.253}, {""cam"": ""cam03"", ""label"": ""person"", ""confidence"": 0.37110036611557007, ""iou"": 0.262}, {""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.5007832050323486, ""iou"": 0.29}]",no,no
+RV-0212,L2,s03f48,6895,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0213,L2,s03f48,6896,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0216,L2,s03f48,6899,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0217,L2,s03f48,6901,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0218,L2,s03f48,6903,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0219,L2,s03f48,6905,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0220,L2,s03f48,6908,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0221,L2,s03f48,7481,Bus,2A202603190,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.8725230097770691, ""iou"": 0.315}]",no,no
+RV-0222,L2,s04f38,6915,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.9294763803482056, ""iou"": 0.609}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9439794421195984, ""iou"": 0.831}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8828033208847046, ""iou"": 0.657}]",[],no,no
+RV-0224,L2,s04f38,6917,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8987612724304199, ""iou"": 0.855}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9203433990478516, ""iou"": 0.853}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.8594481945037842, ""iou"": 0.513}]",[],no,no
+RV-0226,L2,s04f38,6919,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.6937702894210815, ""iou"": 0.868}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8679391145706177, ""iou"": 0.821}]",[],no,no
+RV-0227,L2,s04f38,6920,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.530641496181488, ""iou"": 0.792}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8139526844024658, ""iou"": 0.835}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.2609288990497589, ""iou"": 0.527}]",[],no,no
+RV-0228,L2,s04f38,6921,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8147619962692261, ""iou"": 0.806}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8193458914756775, ""iou"": 0.813}]",[],no,no
+RV-0229,L2,s04f38,6922,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.6905878186225891, ""iou"": 0.619}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7366165518760681, ""iou"": 0.695}]",[],no,no
+RV-0230,L2,s04f38,6923,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8000624179840088, ""iou"": 0.798}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8922902345657349, ""iou"": 0.814}]",[],no,no
+RV-0231,L2,s04f38,6924,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.5800484418869019, ""iou"": 0.757}]",[],no,no
+RV-0232,L2,s04f38,6925,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0233,L2,s04f38,6927,Cyclist,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0234,L2,s04f38,6928,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0235,L2,s04f38,6929,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0236,L2,s04f38,6931,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0237,L2,s04f38,6932,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0238,L2,s04f38,6933,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0239,L2,s04f38,6934,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.5800484418869019, ""iou"": 0.359}]",[],no,no
+RV-0245,L2,s05f24,6940,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0246,L2,s05f24,6941,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.34924617409706116, ""iou"": 0.581}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8026153445243835, ""iou"": 0.729}]",[],no,no
+RV-0248,L2,s05f24,6943,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0249,L2,s05f24,6944,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.8620644807815552, ""iou"": 0.338}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8143550753593445, ""iou"": 0.271}]",[],no,no
+RV-0250,L2,s05f24,6945,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5272963047027588, ""iou"": 0.771}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8032068014144897, ""iou"": 0.722}]",[],no,no
+RV-0251,L2,s05f24,6946,Car,2A202603190,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam01"", ""label"": ""person"", ""confidence"": 0.3407728672027588, ""iou"": 0.477}]",no,no
+RV-0252,L2,s05f24,6947,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5896727442741394, ""iou"": 0.709}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8002259135246277, ""iou"": 0.844}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.4049242436885834, ""iou"": 0.601}]",[],no,no
+RV-0254,L2,s05f24,6952,Car,2A202603190,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam09"", ""label"": ""person"", ""confidence"": 0.44149425625801086, ""iou"": 0.296}]",no,no
+RV-0255,L2,s05f24,6953,Car,2A202603190,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.4449743330478668, ""iou"": 0.254}]",[],no,no
+RV-0257,L2,s05f24,6955,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0259,L2,s05f24,6958,Car,2A202603190,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0261,L2,s05f24,6963,Car,2A202603190,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.6156101822853088, ""iou"": 0.34}]",no,no
+RV-0262,L2,s05f24,6966,Car,2A202603190,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.31880858540534973, ""iou"": 0.253}]",no,no
+RV-0264,L3,s01f24,6969,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.7742257714271545, ""iou"": 0.785}]",[],no,no
+RV-0269,L3,s01f24,6974,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.3635784983634949, ""iou"": 0.915}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.6736478805541992, ""iou"": 0.825}]",[],no,no
+RV-0270,L3,s01f24,6975,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.7745800018310547, ""iou"": 0.761}]",[],no,no
+RV-0271,L3,s01f24,6976,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0272,L3,s01f24,6977,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.7315100431442261, ""iou"": 0.737}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7522314190864563, ""iou"": 0.868}]",[],no,no
+RV-0274,L3,s01f24,6980,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5980550050735474, ""iou"": 0.427}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8149231672286987, ""iou"": 0.737}]",[],no,no
+RV-0277,L3,s01f24,6984,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0279,L3,s01f24,6987,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0280,L3,s01f24,6989,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.5980550050735474, ""iou"": 0.575}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8149231672286987, ""iou"": 0.541}]",[],no,no
+RV-0281,L3,s01f24,6990,Car,2A202603199,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.7960152626037598, ""iou"": 0.34}]",no,no
+RV-0282,L3,s01f24,6992,Car,2A202603199,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam01"", ""label"": ""person"", ""confidence"": 0.7190176844596863, ""iou"": 0.316}, {""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.6236356496810913, ""iou"": 0.376}]",no,no
+RV-0283,L3,s01f24,6993,Cyclist,2A202603199,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.6907100677490234, ""iou"": 0.343}, {""cam"": ""cam08"", ""label"": ""person"", ""confidence"": 0.8022275567054749, ""iou"": 0.481}]",no,no
+RV-0284,L3,s01f24,6994,Pedestrian,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0285,L3,s01f24,6995,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0286,L3,s01f24,6999,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0287,L3,s01f24,7484,Bus,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0291,L3,s02f18,7003,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7707800269126892, ""iou"": 0.577}]",[],no,no
+RV-0295,L3,s02f18,7007,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8950563669204712, ""iou"": 0.881}]",[],no,no
+RV-0296,L3,s02f18,7008,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.44531071186065674, ""iou"": 0.611}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.7179127335548401, ""iou"": 0.634}]",[],no,no
+RV-0297,L3,s02f18,7009,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.4991030693054199, ""iou"": 0.417}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.31445562839508057, ""iou"": 0.42}]",[],no,no
+RV-0298,L3,s02f18,7011,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.31445562839508057, ""iou"": 0.487}]",[],no,no
+RV-0299,L3,s02f18,7012,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0300,L3,s02f18,7014,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0301,L3,s02f18,7015,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.5471651554107666, ""iou"": 0.327}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.7707800269126892, ""iou"": 0.275}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.4991030693054199, ""iou"": 0.575}]",[],no,no
+RV-0302,L3,s02f18,7017,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0303,L3,s02f18,7018,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0304,L3,s02f18,7019,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0305,L3,s02f18,7021,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0306,L3,s02f18,7022,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0308,L3,s02f18,7026,Car,2A202603199,Docker YOLO26s,class_conflict_candidate,[],"[{""cam"": ""cam07"", ""label"": ""person"", ""confidence"": 0.7061132788658142, ""iou"": 0.32}]",no,no
+RV-0314,L3,s03f00,7033,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.7244202494621277, ""iou"": 0.4}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.8963306546211243, ""iou"": 0.787}]",[],no,no
+RV-0316,L3,s03f00,7035,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.6892651915550232, ""iou"": 0.666}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.5769898295402527, ""iou"": 0.538}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.559542715549469, ""iou"": 0.79}]",[],no,no
+RV-0317,L3,s03f00,7036,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0318,L3,s03f00,7037,Truck,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0319,L3,s03f00,7038,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0320,L3,s03f00,7039,Truck,2A202603199,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam01"", ""label"": ""truck"", ""confidence"": 0.5675328969955444, ""iou"": 0.686}, {""cam"": ""cam03"", ""label"": ""truck"", ""confidence"": 0.4240798056125641, ""iou"": 0.711}]","[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.26849088072776794, ""iou"": 0.674}, {""cam"": ""cam03"", ""label"": ""bus"", ""confidence"": 0.5110372304916382, ""iou"": 0.712}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.8633961081504822, ""iou"": 0.37}]",no,no
+RV-0321,L3,s03f00,7040,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0322,L3,s03f00,7043,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0324,L3,s03f00,7046,Truck,2A202603199,Docker YOLO26s,mixed_class_evidence,"[{""cam"": ""cam05"", ""label"": ""truck"", ""confidence"": 0.2829761207103729, ""iou"": 0.745}, {""cam"": ""cam09"", ""label"": ""truck"", ""confidence"": 0.45351094007492065, ""iou"": 0.792}]","[{""cam"": ""cam05"", ""label"": ""car"", ""confidence"": 0.7127586603164673, ""iou"": 0.715}, {""cam"": ""cam09"", ""label"": ""bus"", ""confidence"": 0.28770390152931213, ""iou"": 0.802}]",no,no
+RV-0325,L3,s03f00,7047,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0326,L3,s03f00,7048,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.6041948199272156, ""iou"": 0.654}]",[],no,no
+RV-0327,L3,s03f59,7049,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8241597414016724, ""iou"": 0.724}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.916743278503418, ""iou"": 0.746}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8379961848258972, ""iou"": 0.768}]",[],no,no
+RV-0331,L3,s03f59,7053,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0332,L3,s03f59,7054,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8241597414016724, ""iou"": 0.255}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.916743278503418, ""iou"": 0.269}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.8379961848258972, ""iou"": 0.424}]",[],no,no
+RV-0333,L3,s03f59,7055,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0334,L3,s03f59,7056,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0335,L3,s03f59,7057,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0336,L3,s03f59,7058,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0337,L3,s03f59,7061,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0338,L3,s03f59,7062,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0340,L3,s03f59,7065,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0341,L3,s03f59,7066,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0343,L3,s03f59,7069,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0344,L3,s03f59,7070,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8986124992370605, ""iou"": 0.262}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9317198395729065, ""iou"": 0.283}]",[],no,no
+RV-0345,L3,s03f59,7072,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0347,L3,s03f59,7075,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.484347939491272, ""iou"": 0.258}]",[],no,no
+RV-0348,L3,s03f59,7078,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0349,L3,s03f59,7081,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0350,L3,s03f59,7485,Bus,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam05"", ""label"": ""bus"", ""confidence"": 0.5274460911750793, ""iou"": 0.901}, {""cam"": ""cam09"", ""label"": ""bus"", ""confidence"": 0.9304377436637878, ""iou"": 0.809}]",[],no,no
+RV-0351,L3,s04f46,7090,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8254522085189819, ""iou"": 0.588}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.9274386167526245, ""iou"": 0.868}, {""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.9139876365661621, ""iou"": 0.615}]",[],no,no
+RV-0352,L3,s04f46,7091,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.819606602191925, ""iou"": 0.686}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9144810438156128, ""iou"": 0.757}, {""cam"": ""cam06"", ""label"": ""car"", ""confidence"": 0.5491540431976318, ""iou"": 0.431}]",[],no,no
+RV-0353,L3,s04f46,7092,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.9247724413871765, ""iou"": 0.755}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9617918133735657, ""iou"": 0.869}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.9178652167320251, ""iou"": 0.759}]",[],no,no
+RV-0354,L3,s04f46,7093,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.7196128964424133, ""iou"": 0.938}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8716709017753601, ""iou"": 0.931}]",[],no,no
+RV-0355,L3,s04f46,7094,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.49986532330513, ""iou"": 0.566}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.586641252040863, ""iou"": 0.805}]",[],no,no
+RV-0356,L3,s04f46,7095,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam08"", ""label"": ""car"", ""confidence"": 0.5817193984985352, ""iou"": 0.488}, {""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.60981285572052, ""iou"": 0.819}]",[],no,no
+RV-0357,L3,s04f46,7096,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8039448261260986, ""iou"": 0.826}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.8962497115135193, ""iou"": 0.831}]",[],no,no
+RV-0359,L3,s04f46,7098,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9617918133735657, ""iou"": 0.304}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.9178652167320251, ""iou"": 0.318}]",[],no,no
+RV-0360,L3,s04f46,7101,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0362,L3,s05f30,7105,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam01"", ""label"": ""car"", ""confidence"": 0.8669093251228333, ""iou"": 0.806}, {""cam"": ""cam03"", ""label"": ""car"", ""confidence"": 0.9128636717796326, ""iou"": 0.837}, {""cam"": ""cam07"", ""label"": ""car"", ""confidence"": 0.5708792805671692, ""iou"": 0.468}]",[],no,no
+RV-0367,L3,s05f30,7110,Truck,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0370,L3,s05f30,7113,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.2969880700111389, ""iou"": 0.296}]",[],no,no
+RV-0372,L3,s05f30,7115,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0376,L3,s05f30,7120,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0377,L3,s05f30,7121,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0379,L3,s05f30,7124,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0380,L3,s05f30,7125,Car,2A202603199,Docker YOLO26s,model_supports_existing_class,"[{""cam"": ""cam09"", ""label"": ""car"", ""confidence"": 0.2969880700111389, ""iou"": 0.254}]",[],no,no
+RV-0382,L3,s05f30,7128,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0383,L3,s05f30,7129,Cyclist,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0384,L3,s05f30,7130,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no
+RV-0385,L3,s05f30,7131,Car,2A202603199,Docker YOLO26s,no_matching_2d_detection,[],[],no,no

@@ -1,0 +1,42 @@
+{
+  "source_commit": "d89e8fca67891874784f2adbcf9f56c2537d97cb",
+  "source_branch": "main (before merge)",
+  "active_source_commit": "acd93c76946a385a9e6a154d937998ee0da19403",
+  "files": [
+    {
+      "original_path": "ket-qua/checks.py",
+      "archived_path": "ket-qua/history/main-cp6/checks.py",
+      "sha256": "4dd53275431d2f34a81c3220705af7e65f818b43621abc008b6ccb06b7e78a3e"
+    },
+    {
+      "original_path": "ket-qua/cr_form.csv",
+      "archived_path": "ket-qua/history/main-cp6/cr_form.csv",
+      "sha256": "4dc3d1d9de1944459978525d3ccea6a8ff057f7df937566a0ac132137e550e11"
+    },
+    {
+      "original_path": "ket-qua/flags_eval_r1.csv",
+      "archived_path": "ket-qua/history/main-cp6/flags_eval_r1.csv",
+      "sha256": "0d2ce9fe59d2ffa7567c5384eb49692147db32c2c6ff8627f0def02e047dea88"
+    },
+    {
+      "original_path": "ket-qua/guideline_v1.md",
+      "archived_path": "ket-qua/history/main-cp6/guideline_v1.md",
+      "sha256": "76dd7023c44340628869da15c72f08cb3ed73ea405831f13c5a18dde32f8e909"
+    },
+    {
+      "original_path": "ket-qua/member_report_v0.md",
+      "archived_path": "ket-qua/history/main-cp6/member_report_v0.md",
+      "sha256": "3143804ba90891ec705502cf1fb24f9ea3fc34ecdf93725cf7f9699ada375442"
+    },
+    {
+      "original_path": "ket-qua/script_eval_r1.json",
+      "archived_path": "ket-qua/history/main-cp6/script_eval_r1.json",
+      "sha256": "43805c164b96c4719ec447cb5490aa1582df3a2a964cd8567a93aae5581cf23d"
+    },
+    {
+      "original_path": "ket-qua/script_report.md",
+      "archived_path": "ket-qua/history/main-cp6/script_report.md",
+      "sha256": "85e640ab3144b6ba0f7f8e95da6cf62766a261cc2fb63c9bbdd18a245ca7b404"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L4,s05f42,,Bus,2A202603190,2A202603050,2,E5,nang,co,PL,"AI K1: Bus omitted since r0 (no BEV overlap >0.15); Day13 cuboid + calibrated cam05/cam09 + YOLO26s bus confidence 0.750. Added at 20.77m; occluded by sedan/SUV. Geometry inherited from learner reference, human recheck pending. Reviewer field denotes assigned role, not human execution.",khong

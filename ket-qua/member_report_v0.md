@@ -1,44 +1,46 @@
-# Báo cáo thành viên v0 — Nhom42 · Day 24 (CP06)
+# Điểm yếu và mục tiêu trước vòng 2
 
-**Cơ sở đo:** số dòng audit vòng 1 trong từng phần việc, lấy từ `ket-qua/audit_log_r1.csv` và `ket-qua/audit_report_r1.json`. Vòng 2 đo lại trên cùng định nghĩa (dòng audit theo phần việc), cùng đơn vị (lỗi trên hộp) và cùng cơ sở so sánh: bản v0 là `r1_L<n>_K2.csv`, bản v1 là `r2_L<n>_K2.csv`.
+Nguồn: `audit_log_r1.csv` (431 dòng), `audit_report_r1.json`, `schedule.csv`. Dòng audit do AI/model tạo theo session; không suy ra người thật đã thực hiện các quan sát đó. Bảng dưới dùng phân loại nguồn T của audit, không quy toàn bộ 390 lỗi nguồn PL thành lỗi cá nhân. Không xếp hạng thành viên.
 
-**Lưu ý duyệt:** các đề xuất đổi guideline `CR-01`…`CR-04` đang chờ coach duyệt ở `cr_form.csv`; chưa duyệt thì vòng 2 áp dụng quy tắc v0. Mục tiêu dưới đây chốt trước khi làm vòng 2, cần nhóm/coach xác nhận số liệu.
+## Mã lỗi nguồn T theo tác giả
 
-## 1. Điểm yếu, hành động và mục tiêu vòng 2
+| Tác giả | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Tổng |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2A202603050 | 2 | 0 | 11 | 0 | 0 | 0 | 2 | 2 | 17 |
+| 2A202603166 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 1 | 5 |
+| 2A202603171 | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 4 |
+| 2A202603190 | 0 | 0 | 5 | 0 | 0 | 0 | 0 | 3 | 8 |
+| 2A202603199 | 0 | 0 | 5 | 0 | 0 | 0 | 1 | 1 | 7 |
 
-| Mã HV | Thành viên | Vai trò vòng 1 | Điểm yếu (số liệu vòng 1) | Hành động đo được | Mục tiêu v1 vòng 2 |
-| --- | --- | --- | --- | --- | --- |
-| 2A202603050 | Cao Quang Linh | T L1 · K1 L5 · Phụ trách guideline/mã lỗi | Phần L1 có 108 dòng audit: E8 56 (51.9%), E3 28, E7 19, E1 4, E4 1; khi K1 L5 còn sót 2 E1. | Trước khi lưu hộp hàng đợi, so footprint với hàng xóm kề cận và bật `occluded` khi ≥30% phạm vi nhìn thấy bị che; sau khi căn tâm, kiểm lại l/w/h so với dải tham chiếu; K1 đối chiếu hướng đầu với xe cùng làn. | Lỗi audit L1 ≤ 75 (từ 108); E8 L1 ≤ 40; sót E1/E4 khi K1 L5 ≤ 1 ca. |
-| 2A202603166 | Đặng Quốc Thái | T L2 · K1 L1 | Phần L2 có 91 dòng audit: E8 58 (63.7%), E3 20, E7 10, E1 3; K1 L1 sót 4 E1 và 1 E4. | Ở lượt K1, làm một pass hướng đầu/lớp cho hộp dài và người–xe hai bánh; soi ranh giới Car/Truck và Pedestrian/Cyclist bằng camera trước khi duyệt. | Lỗi audit L2 ≤ 65; E8 L2 ≤ 40; sót E1/E4 khi K1 L1 ≤ 1 ca. |
-| 2A202603171 | Đặng Minh Quân | T L3 · K1 L2 · Phụ trách sprint script | Phần L3 có 79 dòng audit: E8 52 (65.8%), E7 11, E3 11, E1 4, E4 1; K1 L2 sót 3 E1. Luật vòng 1 recall E8 = 0.008, E1 = 0.125. | Kiểm che khuất trên camera thay vì chỉ dựa gần/xa trong BEV; cập nhật luật E8/E1 cho vòng 2; đối chiếu hướng đầu với xe cùng làn. | Lỗi audit L3 ≤ 55; E8 L3 ≤ 35; E7 L3 ≤ 8. |
-| 2A202603190 | Nguyễn Hải Đăng | T L4 · K1 L3 · Phụ trách QC5 | Phần L4 có 69 dòng audit: E8 35, E3 19, E7 12, E1 3; K1 L3 sót 4 E1 và 1 E4. | K1 tách riêng một pass hướng đầu/lớp cho hộp dài và người–xe hai bánh; tác giả kiểm cả ba chiều sau khi căn tâm. | Lỗi audit L4 ≤ 50; E3 L4 ≤ 12; sót E1/E4 khi K1 L3 ≤ 1 ca. |
-| 2A202603199 | Nguyễn Tuấn Hưng | T L5 · K1 L4 · Phụ trách gom audit/snapshot | Phần L5 có 84 dòng audit: E8 47, E7 18 (E7 cao nhất nhóm), E3 17, E1 2; K1 L4 sót 3 E1. | Căn tâm theo cụm điểm và đo lệch tâm trước khi lưu, rồi mới kiểm kích thước; K1 đối chiếu hướng đầu với xe cùng làn. | Lỗi audit L5 ≤ 60; E7 L5 ≤ 10. |
+## Lỗi K1 bỏ lọt theo hồ sơ, K2 mới bắt
 
-## 2. Số liệu nền vòng 1
+| K1 | E1 | E4 | Tổng |
+| --- | ---: | ---: | ---: |
+| 2A202603050 | 2 | 0 | 2 |
+| 2A202603166 | 4 | 1 | 5 |
+| 2A202603171 | 3 | 0 | 3 |
+| 2A202603190 | 4 | 1 | 5 |
+| 2A202603199 | 3 | 0 | 3 |
 
-| Phần | Tác giả | Số hộp `r1_T` | Dòng audit | E1 | E3 | E4 | E6 | E7 | E8 |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| L1 | 2A202603050 | 163 | 108 | 4 | 28 | 1 | 0 | 19 | 56 |
-| L2 | 2A202603166 | 157 | 91 | 3 | 20 | 0 | 0 | 10 | 58 |
-| L3 | 2A202603171 | 140 | 79 | 4 | 11 | 1 | 0 | 11 | 52 |
-| L4 | 2A202603190 | 128 | 69 | 3 | 19 | 0 | 0 | 12 | 35 |
-| L5 | 2A202603199 | 143 | 84 | 2 | 17 | 0 | 0 | 18 | 47 |
+Tổng 18 dòng lượt 3. Audit không ghi dòng `nguon_loi=K1`; đây là 0 dòng quy nguồn K1 trong audit, không phải chứng minh không ai gây lỗi mới. Cần chuyển tiếp Gold sau khi coach mở để nhận xét gây thêm đúng/sai.
 
-Ghi chú: E2, E5, E6 không có dòng audit vòng 1 nên không có mẫu số cho các mã này; số `0` trong bảng nghĩa là không có dòng audit, chứ không phải đã kiểm và sạch lỗi. Số dòng audit tính trên ca `(frame, hộp, mã lỗi)`, không nhân đôi một hộp cho nhiều lần sửa.
+## Mục tiêu đề xuất cần mỗi người xác nhận trước khi bắt đầu r2
 
-## 3. Cách tính mức đạt mục tiêu
+Định nghĩa chung: số lỗi E3 nguồn T duy nhất theo `(round,lat,frame,box_id,ma_loi,nguon_loi)`, tìm ở lượt 2/3, trên 10 hộp trong snapshot T **trong phạm vi ngang 50 m**. Chốt script/định nghĩa trước r2; báo rõ thay reviewer và số hộp. Số T vòng 1 trong phạm vi: L1=163, L2=157, L3=140, L4=128, L5=143. Riêng K2 L1 còn 162 hộp trong phạm vi; không dùng mẫu số K2 để tính baseline lượt T.
 
-Với mỗi thành viên, tỷ lệ đạt mục tiêu vòng 2:
+| Thành viên | Điểm yếu có số | Hành động đo được do AI chuẩn bị trước | Chỉ số v0 / 10 hộp | Mục tiêu r2 / 10 hộp |
+| --- | --- | --- | ---: | ---: |
+| Linh · L1 | E3 nguồn T: 11/17 lỗi nguồn T | AI đối chiếu cả 3 chiều với cụm điểm và camera, người xem ngoại lệ | 11/163×10 = 0,6748 | ≤0,3374 |
+| Thái · L2 | E3 nguồn T: 4/5 | Như trên; thêm kiểm van chở hàng/chở người khi kích thước bất thường | 4/157×10 = 0,2548 | ≤0,1274 |
+| Quân · L3 | E3 nguồn T: 2/4 | Kiểm kích thước trước lưu; đo riêng ca script bắt và ca bỏ sót | 2/140×10 = 0,1429 | ≤0,0714 |
+| Đăng · L4 | E3 nguồn T: 5/8 | Ưu tiên đối chiếu ba frame có tham chiếu Day13, không sao chép đáp án cũ | 5/128×10 = 0,3906 | ≤0,1953 |
+| Hưng · L5 | E3 nguồn T: 5/7 | AI fit có kiểm tra nền, người xác nhận ca biên/che khuất | 5/143×10 = 0,3497 | ≤0,1748 |
 
-```
-tỷ lệ đạt = (số lỗi v1 − số lỗi v0) / (mục tiêu − số lỗi v0),  kẹp trong [0, 1]
-```
+Mục tiêu giảm 50% ở cả năm L là đề xuất lập trước r2, chưa phải cam kết của thành viên. Dùng giá trị phân số đầy đủ để tính điểm, không dùng số làm tròn trong bảng. Nếu số hộp/phạm vi/guideline thay đổi, ghi riêng và không tuyên bố cải thiện so sánh được khi định nghĩa đã đổi.
 
-- Nếu bản v1 đạt hoặc tốt hơn mục tiêu thì tỷ lệ = 1; nếu vẫn bằng/vùng xấu hơn vòng 1 thì tỷ lệ = 0.
-- Đo trên cùng phần việc, cùng định nghĩa dòng audit và cùng ngưỡng mã lỗi; không đổi đơn vị hay cách đếm giữa hai vòng.
-- Điểm cải thiện của nhóm = 7 điểm × trung bình tỷ lệ đạt của tất cả thành viên (theo RUBRIC mục cách tính 7 điểm cải thiện).
+## Lỗi lặp lại và CR
 
-## 4. Liên hệ với guideline
+E8=248 → CR-01; rủi ro mặt nền/fit hình học → CR-02 (chưa có E2 xác minh trong audit); E1=16, cả 16 dòng ở lượt 3 → CR-03. Các CR đều chờ coach. Báo cáo v1 sau r2 phải thêm số thật và ba kết luận có số; hiện chưa có cơ sở điền cải thiện hay năng suất theo thời gian.
 
-- Các điểm yếu chủ đạo là E8 che khuất và E3 kích thước, tiếp theo E7 tâm; E1 chủ yếu là đảo đầu 180° cần camera xác nhận.
-- Đề xuất chỉnh quy tắc tương ứng ở `cr_form.csv` (`CR-01` che khuất, `CR-02` kích thước/tâm, `CR-03` hướng đầu, `CR-04` người–xe hai bánh). Chỉ áp dụng mục nào được coach duyệt; `guideline_v1.md` ghi trạng thái duyệt của từng mã đề xuất.
+
+Bản CP5/CP6 trên `main` trước merge được giữ nguyên tại [history/main-cp6](history/main-cp6/README.md); xem ghi chú để đối chiếu đúng phiên bản luật, số đo và CR.

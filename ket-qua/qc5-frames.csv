@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s04f23,SCAN-L1,cho_phan_xu,,,,,R-NHOM42-08,7 cameras inferred by Docker YOLO26s; this does not exclude missed objects. Full scene scan confirmation pending.,AI; assigned K1 2A202603171,,No all-clear or human signature inferred.
+L2,s04f38,SCAN-L2,cho_phan_xu,,,,,R-NHOM42-08,7 cameras inferred by Docker YOLO26s; this does not exclude missed objects. Full scene scan confirmation pending.,AI; assigned K1 2A202603190,,No all-clear or human signature inferred.
+L3,s04f46,SCAN-L3,cho_phan_xu,,,,,R-NHOM42-08,7 cameras inferred by Docker YOLO26s; this does not exclude missed objects. Full scene scan confirmation pending.,AI; assigned K1 2A202603199,,No all-clear or human signature inferred.
+L4,s05f42,SCAN-L4,cho_phan_xu,,,,,R-NHOM42-08,7 cameras inferred by Docker YOLO26s; this does not exclude missed objects. Full scene scan confirmation pending.,AI; assigned K1 2A202603050,,No all-clear or human signature inferred.
+L5,s05f07,SCAN-L5,cho_phan_xu,,,,,R-NHOM42-08,7 cameras inferred by Docker YOLO26s; this does not exclude missed objects. Full scene scan confirmation pending.,AI; assigned K1 2A202603166,,No all-clear or human signature inferred.

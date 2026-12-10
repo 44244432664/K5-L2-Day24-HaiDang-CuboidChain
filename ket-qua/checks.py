@@ -1,13 +1,4 @@
-"""Flag cuboids for review using a local VF point cloud and a snapshot CSV.
-
-Round-1 rule set for Nhom42. The three starter rules check the box bottom
-(E2), reference size (E3) and sparse point count (E6). Four additional rules
-screen the center offset (E7), heavy neighbour overlap / occlusion (E8),
-heading-axis mismatch (E1) and class-shape mismatch (E4).
-
-These are geometry-only screening rules. A flag with no audit row is not a
-proven false alarm: open it with scripts/bev_viz.py before concluding.
-"""
+"""Flag cuboids for review using a local VF point cloud and a snapshot CSV."""
 
 import argparse
 import csv
@@ -16,6 +7,10 @@ import math
 from pathlib import Path
 import re
 import sys
+
+# Use the repository's rotated polygon intersection, not axis-aligned overlap.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from prelabel import bev_iou
 
 import numpy as np
 
@@ -27,17 +22,6 @@ SIZES = {
     "Cyclist": ((1.6, 3.5), (0.5, 1.5), (1.4, 2.0)),
     "Pedestrian": ((0.3, 0.9), (0.3, 0.9), (0.9, 1.95)),
 }
-
-# Thresholds tied to guideline_v0.md (R-NHOM42-04/06): bottom gap 0.30 m,
-# center offset 0.30 m; overlap and axis-spread ratios are conservative
-# screeners so a clear hit is worth a reviewer's time.
-CENTER_OFFSET_M = 0.85
-OVERLAP_NEIGHBOUR_M = 5.0
-OVERLAP_MAX_DIST_M = 3.5
-OVERLAP_SHARE = 0.30
-AXIS_SPREAD_RATIO = 1.15
-MIN_POINTS_CENTER = 10
-MIN_POINTS_AXIS = 15
 
 
 class Context:
@@ -75,23 +59,6 @@ class Context:
         return [other for other in self.boxes if other["id"] != box["id"]
                 and math.hypot(other["x"] - box["x"], other["y"] - box["y"]) <= radius]
 
-    def own_mask(self, box):
-        u, v = self.footprint(box)
-        return (u <= box["l"] / 2) & (v <= box["w"] / 2) \
-            & (abs(self.points[:, 2] - box["z"]) <= box["h"] / 2)
-
-    def share_in(self, box, other):
-        """Fraction of this box's own points that fall inside the neighbour box."""
-        own = self.own_mask(box)
-        if not own.any():
-            return 0.0
-        u, v = self.footprint(other)
-        inside = (u <= other["l"] / 2) & (v <= other["w"] / 2) \
-            & (abs(self.points[:, 2] - other["z"]) <= other["h"] / 2)
-        return float((inside & own).sum() / own.sum())
-
-
-# --- Starter rules -----------------------------------------------------------
 
 def rule_day(box, ctx):
     ground = ctx.ground_z(box)
@@ -110,59 +77,46 @@ def rule_pts(box, ctx):
     return ["E6"] if len(ctx.points_in_box(box)) < 5 else []
 
 
-# --- New rules based on round-1 audit errors --------------------------------
-
-def rule_center(box, ctx):
-    """E7: the LiDAR cluster centroid sits clearly off the box centre."""
-    pts = ctx.points_in_box(box)
-    if len(pts) < MIN_POINTS_CENTER:
-        return []
-    off = math.hypot((pts[:, 0] - box["x"]).mean(), (pts[:, 1] - box["y"]).mean())
-    return ["E7"] if off > CENTER_OFFSET_M else []
-
-
-def rule_overlap(box, ctx):
-    """E8: a nearby neighbour shares a large part of this box's footprint,
-    i.e. one box plausibly occludes the other in the camera/view."""
-    own = ctx.own_mask(box)
-    if own.sum() < 8:
-        return []
-    for other in ctx.neighbors(box, OVERLAP_NEIGHBOUR_M):
-        dist = math.hypot(other["x"] - box["x"], other["y"] - box["y"])
-        if dist >= OVERLAP_MAX_DIST_M:
-            continue
-        if ctx.share_in(box, other) > OVERLAP_SHARE:
-            return ["E8"]
-    return []
+def rule_duplicate(box, ctx):
+    """E6 candidate only: overlapping real objects still require camera review."""
+    return ["E6"] if any(
+        other["cls"] == box["cls"] and bev_iou(box, other) > 0.3
+        and min(box["z"] + box["h"] / 2, other["z"] + other["h"] / 2)
+        > max(box["z"] - box["h"] / 2, other["z"] - other["h"] / 2)
+        for other in ctx.neighbors(box, (box["l"] + 18.5) / 2)
+    ) else []
 
 
 def rule_axis(box, ctx):
-    """E1: box long axis and the point-cloud elongation disagree (likely a
-    ~90° heading swap). A 180° head/back reversal cannot be told from a
-    symmetric footprint; that case still needs a camera check."""
-    if len(ctx.points_in_box(box)) < MIN_POINTS_AXIS or box["l"] <= box["w"] + 0.3:
+    """E1 axis candidate. PCA cannot distinguish the front from the rear."""
+    if box["cls"] not in {"Car", "Truck", "Bus"}:
         return []
-    u, v = ctx.footprint(box)
-    own = ctx.own_mask(box)
-    std_u, std_v = u[own].std(), v[own].std()
-    return ["E1"] if std_u > 1e-6 and std_v > AXIS_SPREAD_RATIO * std_u else []
+    pts = ctx.points_in_box(box)
+    if len(pts) < 30:
+        return []
+    eigenvalues, eigenvectors = np.linalg.eigh(np.cov(pts[:, :2].T))
+    if eigenvalues[0] <= 0 or eigenvalues[1] / eigenvalues[0] < 4:
+        return []
+    axis = math.atan2(eigenvectors[1, 1], eigenvectors[0, 1])
+    delta = abs((box["yaw"] - axis + math.pi / 2) % math.pi - math.pi / 2)
+    return ["E1"] if delta > math.radians(30) else []
 
 
-def rule_class_shape(box, ctx):
-    """E4: box dimensions are implausible for its class (possible label swap).
-    Camera evidence is still required to choose the correct class."""
-    l, w, h, cls = box["l"], box["w"], box["h"], box["cls"]
-    if cls == "Car" and l > 5.4:
-        return ["E4"]
-    if cls == "Bus" and (w < 2.4 or h < 2.9):
-        return ["E4"]
-    if cls == "Truck" and (w > 2.7 or h > 3.0):
-        return ["E4"]
-    if cls == "Pedestrian" and (h > 2.05 or w > 0.95):
-        return ["E4"]
-    if cls == "Cyclist" and (h < 1.25 or h > 2.1):
-        return ["E4"]
-    return []
+def rule_center(box, ctx):
+    """E7 candidate; median of visible surfaces is not a true object center."""
+    pts = ctx.points_in_box(box)
+    if len(pts) < 30:
+        return []
+    center = np.median(pts[:, :2], axis=0)
+    offset = math.hypot(center[0] - box["x"], center[1] - box["y"])
+    return ["E7"] if offset > max(0.3, 0.25 * min(box["l"], box["w"])) else []
+
+
+def rule_ground_only(box, ctx):
+    """E6 candidate when all returns are near ground; never auto-delete."""
+    pts, ground = ctx.points_in_box(box), ctx.ground_z(box)
+    return ["E6"] if (ground is not None and len(pts) >= 5
+                      and np.percentile(pts[:, 2], 95) <= ground + 0.25) else []
 
 
 def load_snapshot(path):
