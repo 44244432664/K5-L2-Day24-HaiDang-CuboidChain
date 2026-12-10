@@ -1,6 +1,6 @@
 # Quyết định lô Day24: HOLD
 
-Bộ v1: 5 snapshot r2 K2, tổng 732 hộp, 731 trong phạm vi ngang 50 m. SHA256 và quy tắc tại v1_freeze_manifest.json; cần gắn commit công bố trước lượt người kiểm.
+Bộ v1: 5 snapshot r2 K2, tổng 732 hộp, 731 trong phạm vi ngang 50 m. SHA256 và quy tắc tại v1_freeze_manifest.json; commit khóa là `34f45ec` trên nhánh `dang`, đã công bố trước lượt người xác nhận QC5.
 
 Đã chuẩn bị mẫu 60 hộp duy nhất (12/L), seed 42, 13 hộp thuộc frame khó; có lớp Truck/Bus và dải >30–50 m. Đây là mẫu để kiểm, chưa phải 60 hộp đã được xác nhận đúng.
 

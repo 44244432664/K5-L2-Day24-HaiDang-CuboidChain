@@ -10,7 +10,7 @@
 | --- | --- | --- |
 | CP08 | Hash khóa v1; mẫu ngẫu nhiên phân tầng 60 hộp, seed 42, 12/L và 13 hộp frame khó; hai CSV và memo Hold | 60 mẫu chưa xác nhận đầy đủ hình học/hướng/che khuất; 5 lượt quét E5 còn chờ xác minh. Không tính tỷ lệ lỗi bằng 0 khi còn thiếu kiểm. |
 | CP09 | PDF 5 trang đã render kiểm; báo cáo Gold chưa được cung cấp; đáp án exit ticket do AI đề xuất | Coach không cung cấp Gold theo người dùng xác nhận. Không có bằng chứng 5 thành viên đã nộp exit ticket; không ký thay cá nhân. |
-| CP10 | Bộ hồ sơ và mã hỗ trợ chuẩn bị để công bố riêng nhánh `dang`; checker round-1/qc/submit đạt cấu trúc | Việc nộp LMS của từng thành viên chưa được thực hiện trong phiên này. |
+| CP10 | Bộ hồ sơ và mã hỗ trợ đã công bố riêng nhánh `dang`; commit khóa v1 `34f45ec`; checker round-1/qc/submit đạt cấu trúc; HTTP không đăng nhập xác nhận hồ sơ và PDF công khai, hash khớp | Việc nộp LMS của từng thành viên chưa được thực hiện trong phiên này. |
 
 Coach xét CR sau khi nộp theo người dùng xác nhận. Cả ba CR vẫn chờ duyệt; guideline v1 giữ nguyên nội dung v0, không áp dụng CR hoặc đơn A/B chưa được giao. Các điều kiện chưa đạt vẫn để mở trong [CP.md](../CP.md), không tích xong chỉ vì có tệp.
 

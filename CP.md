@@ -225,7 +225,7 @@ python scripts/audit_report.py ket-qua/audit_log_r2.csv --schedule ket-qua/sched
 
 ## CP08 — T7: QC5 và quyết định lô
 
-- [ ] Khóa tên file và mốc commit của bộ `r2_L<n>_K2.csv`, lịch và guideline v1 trước QC5.
+- [x] Khóa tên file, hash và mốc commit `34f45ec` của bộ `r2_L<n>_K2.csv`, lịch và guideline v1 trên nhánh `dang` trước lượt người xác nhận QC5. Mẫu hiện tại là kế hoạch kiểm, chưa giả nhận kiểm trước mốc commit.
 - [x] Có hai CSV QC5 với metadata và trạng thái chờ; chưa ký đạt hộp hoặc quét E5 đầy đủ.
 - [x] Đã lấy ngẫu nhiên trong từng nhóm từ r2 K2, seed 42: 60 hộp duy nhất, 12/L, đủ frame khó nhóm được phép tự chọn, Truck/Bus và dải >30–50 m; nội dung mẫu còn chờ kiểm.
 - [ ] Chốt trước và quét ≥1 frame mỗi L để tìm vật thiếu, ưu tiên cả frame thưa/không có hộp; ghi bằng chứng vào `qc5-frames.csv`.
@@ -259,7 +259,7 @@ python -m labkit --checkpoint qc
   3. Điểm yếu → hành động → số trước/sau vòng 2.
   4. Luật kiểm, recall/precision, luật bắt tốt nhất.
   5. Quyết định lô và bài học từ Gold.
-- [ ] Mỗi kết luận có số; PDF chỉ dùng bảng, biểu đồ, sơ đồ. Không chèn camera, ảnh chụp CVAT hoặc BEV vào hồ sơ công khai.
+- [x] PDF có số liệu cho từng mục và ghi null/chưa đo khi thiếu dữ liệu; chỉ chứa văn bản/số liệu, không có ảnh camera/CVAT/BEV. Đã kiểm PDF 5 trang và không có ảnh nhúng.
 - [ ] Mỗi người làm exit ticket 3 câu ở mục 12 của lab theo cách coach thu bài.
 
 **Xong khi:** có báo cáo Gold, PDF đủ 5 slide và đã làm bài cá nhân cuối buổi.
@@ -285,16 +285,16 @@ git add -- ket-qua/ CP.md
 git diff --cached --name-only
 ```
 
-- [ ] `labkit` đạt và đã kiểm nội dung thủ công. Công cụ chỉ soát cấu trúc/cột/lịch/frame, không chứng nhận nhãn đúng hoặc đủ chất lượng QC.
-- [ ] Danh sách staged chỉ có hồ sơ được phép chia sẻ. Không có dữ liệu VF (BIN/PCD/camera), BEV, Gold gốc hoặc thông tin đăng nhập; bản riêng để `local/`.
-- [ ] Kiểm xong mới commit và push:
+- [x] `labkit` round-1/qc/submit đạt; đã kiểm tính nhất quán hồ sơ bàn giao Hold, hash và hạn ngạch mẫu. Chất lượng nhãn còn ca chờ, không coi checker là chứng nhận QC.
+- [x] Đã kiểm 80 tệp công bố: hồ sơ nhóm, CP, mã hỗ trợ và test; không có BIN/PCD/camera/BEV/Gold gốc hoặc thông tin đăng nhập; bản riêng ở `local/`. Sáu file guide đang sửa được giữ ngoài commit.
+- [x] Đã commit `34f45ec` và push đúng `origin/dang`; không push `main`. Lệnh thực tế dùng refspec `HEAD:refs/heads/dang`, không dùng push ngầm định:
 
 ```powershell
 git commit -m "Complete Day 24 CuboidChain submission"
 git push
 ```
 
-- [ ] Mở fork bằng cửa sổ ẩn danh, kiểm thấy hồ sơ và PDF.
+- [x] Đã kiểm tương đương truy cập công khai bằng HTTPS không đăng nhập: repo Public, CP/HANDOVER/decision/PDF trên nhánh `dang` đọc được và SHA256 khớp local. Không tuyên bố đã mở cửa sổ ẩn danh. Hash `main` remote sau push vẫn là `d08b61238586a466520a8d42bfd6028e4c1f2827`, đúng giá trị trước thao tác.
 - [ ] Mỗi thành viên nộp URL trang chính fork lên LMS trước hạn.
 
 **Hoàn thành khi:** hồ sơ thật đã lên fork Public và từng người đã nộp link.

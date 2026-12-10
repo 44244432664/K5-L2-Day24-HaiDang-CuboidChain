@@ -17,7 +17,7 @@ Phần này thay thế các trạng thái lịch sử "chưa có r2/CVAT chưa c
 
 **Việc người làm tối thiểu sau AI:** kiểm 127 hộp trong bảng gộp và 5 frame, phản hồi theo ID server; mỗi người xác nhận mục tiêu và 3 câu exit ticket; coach xem CR sau nộp như người dùng xác nhận. Không có số Gold thì giữ null. Chưa thể gọi lab đạt Release hay hoàn thành toàn bộ CP nội dung chỉ vì checker đủ file.
 
-**Công bố Git:** lần cấp quyền trước đã bị từ chối và tác vụ Git được dừng. Sau đó người dùng yêu cầu rõ ràng hoàn thiện và push riêng nhánh `dang`, tuyệt đối không push `main`; quyền này đang được thực hiện. Bộ hồ sơ bàn giao có trạng thái Hold, không giả nhận nghiệm thu hoặc nộp LMS. Kết quả công bố được xác nhận bằng ref remote; commit khóa v1 tra từ lịch sử `v1_freeze_manifest.json`.
+**Công bố Git:** sau yêu cầu mới của người dùng, đã commit/push bộ hồ sơ riêng nhánh `dang`, commit khóa v1 `34f45ec`. Đã kiểm ref remote và xác nhận `main` giữ nguyên `d08b61238586a466520a8d42bfd6028e4c1f2827` trước/sau thao tác. HTTPS không đăng nhập xác nhận repo Public, CP/HANDOVER/decision/PDF đọc được và hash khớp. Bộ hồ sơ giữ trạng thái Hold, không giả nhận nghiệm thu hoặc nộp LMS. Sáu file guide đang sửa vẫn ở local ngoài commit. Các điều kiện nội dung còn chờ được ghi trong CP và HANDOVER.
 
 **Trạng thái hiện tại: chưa hoàn tất vòng 2/QC5. Chưa có căn cứ Release.** Cổng sửa đáy tự động chưa chọn được ca nào; bản nháp L4 được thêm một hộp Bus tham chiếu Day13 để kiểm lại, còn các nháp khác giữ nhãn r1 K2. Không coi bản nháp là kết quả vòng 2 đã nghiệm thu.
 
