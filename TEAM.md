@@ -7,11 +7,11 @@ Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác gi�
 
 | Phần việc | T                              | K1 vòng 1                      | K2 vòng 1                      | K1 vòng 2                      | K2 vòng 2                      |
 | --------- | ------------------------------ | ------------------------------ | ------------------------------ | ------------------------------ | ------------------------------ |
-| L1        | 2A202603050 - Cao Quang Linh   | 2A202603166 - Đặng Quốc Thái   | 2A202603171 - Đặng Minh Quân   | 2A202603190 - Nguyễn Hải Đăng  | 2A202603199 - Nguyễn Tuấn Hưng |
-| L2        | 2A202603166 - Đặng Quốc Thái   | 2A202603171 - Đặng Minh Quân   | 2A202603190 - Nguyễn Hải Đăng  | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603050 - Cao Quang Linh   |
-| L3        | 2A202603171 - Đặng Minh Quân   | 2A202603190 - Nguyễn Hải Đăng  | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603050 - Cao Quang Linh   | 2A202603166 - Đặng Quốc Thái   |
-| L4        | 2A202603190 - Nguyễn Hải Đăng  | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603050 - Cao Quang Linh   | 2A202603166 - Đặng Quốc Thái   | 2A202603171 - Đặng Minh Quân   |
-| L5        | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603050 - Cao Quang Linh   | 2A202603166 - Đặng Quốc Thái   | 2A202603171 - Đặng Minh Quân   | 2A202603190 - Nguyễn Hải Đăng  |
+| L1 | 2A202603050 - Cao Quang Linh | 2A202603166 - Đặng Quốc Thái | 2A202603171 - Đặng Minh Quân | 2A202603171 - Đặng Minh Quân | 2A202603166 - Đặng Quốc Thái |
+| L2 | 2A202603166 - Đặng Quốc Thái | 2A202603171 - Đặng Minh Quân | 2A202603190 - Nguyễn Hải Đăng | 2A202603190 - Nguyễn Hải Đăng | 2A202603171 - Đặng Minh Quân |
+| L3 | 2A202603171 - Đặng Minh Quân | 2A202603190 - Nguyễn Hải Đăng | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603190 - Nguyễn Hải Đăng |
+| L4 | 2A202603190 - Nguyễn Hải Đăng | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603050 - Cao Quang Linh | 2A202603050 - Cao Quang Linh | 2A202603199 - Nguyễn Tuấn Hưng |
+| L5 | 2A202603199 - Nguyễn Tuấn Hưng | 2A202603050 - Cao Quang Linh | 2A202603166 - Đặng Quốc Thái | 2A202603166 - Đặng Quốc Thái | 2A202603050 - Cao Quang Linh |
 
 | Trách nhiệm           | Thành viên                     |
 | --------------------- | ------------------------------ |

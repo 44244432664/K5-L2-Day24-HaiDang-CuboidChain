@@ -1,0 +1,8 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s02f46,F-01,sach,khong,0,khong,khong,R-NHOM42-08,Quet du 7 cam + BEV 50 m tren 8 hop v1; cac xe xa o cam01/cam03 deu >50 m,2A202603190,khong,Frame it hop nhat L1 (chot truoc khi quet)
+L1,s04f23,F-02,phat_hien,Car,26.36,E5,nang,R-NHOM42-08,cam08 thay ro SUV xam/den giua #6713 va #6717 khong co hop; cum 25 diem LiDAR d_min=21.18m d_med=26.36m <=30m,2A202603190,khong,E5 nang <=30 m; dan den Rework theo muc 8.5
+L1,s04f23,F-03,phat_hien,Car,39.54,E5,chinh,R-NHOM42-08,cam09 thay ro sedan BMW trang sau #7475 ben trai #6724 khong co hop; cum 11 diem LiDAR d_med=39.54m (>30-50m),2A202603190,khong,E5 chinh >30-50 m; bo sung khi sua lo
+L2,s02f50,F-04,sach,khong,0,khong,khong,R-NHOM42-08,Quet du 7 cam + BEV 50 m tren 7 hop v1; khong thay vat chua gan hop trong 50 m,2A202603190,khong,Frame it hop nhat L2 (chot truoc khi quet)
+L3,s04f46,F-05,sach,khong,0,khong,khong,R-NHOM42-08,Quet du 7 cam + BEV 50 m tren 11 hop v1; sedan cam09 chua gan hop nam tai 66.2 m >50 m,2A202603190,khong,Frame it hop nhat & thua diem nhat L3 (57.991 diem)
+L4,s01f33,F-06,sach,khong,0,khong,khong,R-NHOM42-08,Quet du 7 cam + BEV 50 m tren 9 hop v1; sedan cam03 tai 61.5 m >50 m; xe dap bai do khong nguoi lai,2A202603190,khong,Frame it hop nhat L4 (chot truoc khi quet)
+L5,s05f56,F-07,sach,khong,0,khong,khong,R-NHOM42-08,Quet du 7 cam + BEV 50 m tren 4 hop v1; xe van xanh cam08 da co hop #7438; xe cam03 o >130 m,2A202603190,khong,Frame it hop nhat toan lo (4 hop)

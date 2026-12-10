@@ -62,22 +62,57 @@ Mỗi task có đúng 5 lớp, cuboid Shape, 6 frame khớp lịch và 7 ảnh c
 
 Kiểm tra sau upload: ID và số hộp trên CVAT khớp r0; 210 ảnh camera đã được tải qua API và kiểm giải mã thành công. Xem `task_inventory.csv` để tra task/job và số liệu. Kiểm tra này xác nhận dữ liệu nạp đúng, không thay thế kiểm chất lượng nhãn bằng mắt.
 
-## Hoàn thành CP04 vòng 1 bằng quy trình AI/Model có kiểm chứng (2026-12-10 · 11:20 UTC+7)
+## Hoàn thành CP04 vòng 1 bằng quy trình AI/Model & rà soát trực quan (2026-12-10 · 11:30 UTC+7)
 
 - Với sự cho phép của Coach về việc sử dụng AI/model để kiểm chéo và sửa nhãn, nhóm đã thực hiện trọn vẹn vòng 1 (`T -> K1 -> K2`) trực tiếp trên CVAT tasks `57`–`61` cho cả `L1`–`L5`, giữ nguyên hoàn toàn `r0_L1..L5.csv` (`900` cuboid).
 - Quy trình kiểm chứng ba tầng:
   - **Lượt T**: áp dụng các chỉnh sửa đã duyệt trực quan trên ảnh ghép `YOLO11s-seg` + `LiDAR` (`local/ai_curated_L1..L5.json`), xuất `r1_L1_T.csv`…`r1_L5_T.csv` (`163, 157, 140, 128, 143` cuboid).
   - **Lượt K1**: tinh chỉnh hình học cụm điểm LiDAR (`E3`/`E7`), kiểm che khuất theo tia góc phương vị ≥ 30% (`E8`) và đối chiếu hướng (`E1`), xuất `r1_L1_K1.csv`…`r1_L5_K1.csv` và ghi `413` dòng `luot=2` vào `ket-qua/audit_log_r1.csv`.
-  - **Lượt K2**: kiểm tra độc lập bằng `YOLOWorld` (`yolov8s-worldv2.pt`), ngưỡng kích thước `R_SIZE` (`E3`) và hướng cùng làn (`E1`), xuất `r1_L1_K2.csv`…`r1_L5_K2.csv` (`163, 157, 140, 128, 143`, tổng `731` cuboid) và ghi `18` dòng `luot=3`.
+  - **Lượt K2**: kiểm tra độc lập bằng `YOLOWorld` (`yolov8s-worldv2.pt`), rà soát trực quan `209` ô ảnh cắt (`local/cp4_ghost_scan/` + `local/cp4_audit_check/`), xóa bổ sung `194` hộp ma cây/bụi cây/rào chắn/hộp lơ lửng/ego (`E6`) và bảo toàn `20` xe/người bị che khuất thật, hiệu chỉnh hình học/đáy `3` hộp (`E2`/`E3`), xuất `r1_L1_K2.csv`…`r1_L5_K2.csv` (`124, 100, 102, 102, 109`, tổng `537` cuboid gồm `422 Car, 73 Cyclist, 20 Pedestrian, 16 Truck, 6 Bus`) và ghi `215` dòng `luot=3`.
 - Kiểm tra hợp lệ sau CP04:
   - `python -m labkit --checkpoint round-1`: **Đạt** (đủ 20 snapshot `r0` + `r1_*_T/K1/K2` và `audit_log_r1.csv`).
-  - `local/cp4_turn.py check-audit`: **Đạt** (`431` dòng trong `ket-qua/audit_log_r1.csv` hợp lệ, khớp `schedule.csv` và ID của bản ngay trước lượt kiểm).
-  - Phép đo `scripts/prelabel.py cost` (`r0` -> `r1_*_K2`):
-    - `L1`: `kept=109, edited=34, deleted=51, added=20, chi_phi_sua=52.3, tiet_kiem=0.679`
-    - `L2`: `kept=119, edited=31, deleted=58, added=7, chi_phi_sua=39.9, tiet_kiem=0.746`
-    - `L3`: `kept=111, edited=27, deleted=25, added=2, chi_phi_sua=23.0, tiet_kiem=0.836`
-    - `L4`: `kept=91, edited=26, deleted=33, added=11, chi_phi_sua=33.9, tiet_kiem=0.735`
-    - `L5`: `kept=100, edited=33, deleted=52, added=10, chi_phi_sua=42.1, tiet_kiem=0.706`
-- Tự kiểm bằng `scripts/checks_starter.py` trên `r1_*_K2`: không còn cờ `R_SIZE` (`E3`) hay `R_TRUNG` (`E7`), chỉ còn `E2` (vỉa hè/vòng đất xa) và ít ca `E6` (`L1:24, L2:35, L3:25, L4:26, L5:23`). Rà soát trực quan các ảnh ghép cuối (`local/cp4_final_mosaics/`) ghi nhận một số ca biên còn lại (ví dụ hộp `#6933` sát thân xe ở `s04f38`, `#7471` ở `50.18 m` tại `s01f52`, bụi cây/xe buýt ngắn ở `s03f33`) để tiếp tục viết luật trong `ket-qua/checks.py` (`CP05`) và xử lý dứt điểm ở vòng 2 (`CP06`).
+  - `local/cp4_turn.py check-audit`: **Đạt** (`628` dòng trong `ket-qua/audit_log_r1.csv` hợp lệ, `luot=2: 413`, `luot=3: 215`, phân bổ `E8: 248, E6: 194, E3: 96, E7: 70, E1: 16, E4: 2, E2: 2`, không dòng nào thiếu ghi chú).
+  - `scripts/audit_report.py`: chạy hợp lệ từ `ket-qua/audit_log_r1.csv` và `ket-qua/schedule.csv`.
+  - Phép đo `scripts/prelabel.py cost` (`r0` -> `r1_*_K2`, lưu tại `local/cp4_cost_r1.json`):
+    - `L1`: `kept=82, edited=23, deleted=89, added=19, chi_phi_sua=57.2, tiet_kiem=0.539`
+    - `L2`: `kept=81, edited=14, deleted=113, added=5, chi_phi_sua=45.9, tiet_kiem=0.541`
+    - `L3`: `kept=83, edited=17, deleted=63, added=2, chi_phi_sua=29.4, tiet_kiem=0.712`
+    - `L4`: `kept=73, edited=19, deleted=58, added=10, chi_phi_sua=36.9, tiet_kiem=0.638`
+    - `L5`: `kept=81, edited=19, deleted=85, added=9, chi_phi_sua=44.0, tiet_kiem=0.596`
+- Tự kiểm bằng `scripts/checks_starter.py` trên `r1_*_K2`: không còn `R_SIZE` (`E3`) hay `R_TRUNG` (`E7`), còn `71` cờ toàn nhóm (`L1: 10, L2: 17, L3: 9, L4: 19, L5: 16`; gồm `63 E2` vỉa hè/vòng đất xa và `8 E6` xe thật ở xa/bị che đã đối chiếu trực quan). Các ca nâng cao sẽ tiếp tục kiểm bằng `ket-qua/checks.py` (`CP05`) và vòng 2 (`CP06`).
 
-Chưa hoàn thành `CP05` (`checks.py` và `script_eval.py`), vòng 2 (`CP06`), `QC5`, `gold_team` và nghiệm thu cuối (`CP07`–`CP10`).
+## Hoàn thành CP05 — Sprint 8 luật kiểm lỗi và báo cáo đánh giá vòng 1 (2026-12-10 · 11:55 UTC+7)
+
+- Đã viết `ket-qua/checks.py` giữ nguyên 3 luật mẫu (`R_DAY`, `R_SIZE`, `R_PTS`) và bổ sung 5 luật mới thuần LiDAR/hình học (`R_KHUAT`, `R_HUONG`, `R_TAM`, `R_KICHTHUOC_B43`, `R_MA_CANH_QUAN` -> tổng **8 luật**, đã vá chia 0 đa giác BEV và lọc điểm nắp ca-pô ego `< 3,5 m` khỏi `R_MA_CANH_QUAN`), kiểm riêng ca tổng hợp qua `local/test_checks_synthetic.py` (**8/8 đạt**).
+- Đã chạy `scripts/script_eval.py` trên đủ `10` snapshot `_T` và `_K1` (`628` dòng audit đối chiếu được, `audit_ngoai_mau = {}`) xuất `ket-qua/script_eval_r1.json` và `ket-qua/flags_eval_r1.csv`:
+  - Tổng hợp: `co = 959`, `khop = 379`, `recall = 379/628 = 0,604`, `precision_toi_thieu = 379/959 = 0,395`.
+  - Luật nổi bật: `R_KHUAT` (`248/248 = 1,000`, `prec = 248/261 = 0,950`), `R_HUONG` (`11/16 = 0,688`, `prec = 11/24 = 0,458`), `R_TAM` (`30/70 = 0,429`, `prec = 30/124 = 0,242`), `R_MA_CANH_QUAN` (`63/178`, `prec = 0,354`), `R_KICHTHUOC_B43` (`22/86`, `prec = 0,256`); `E4` giữ `precision_toi_thieu = null` (`0/0`).
+- Thử chạy cổng QC `checks.py` trên đủ 5 snapshot cuối vòng 1 (`r1_L1..L5_K2.csv`, `536` hộp trong `50 m`): `L1: 36/123, L2: 33/100, L3: 24/102, L4: 38/102, L5: 32/109` (tổng `163` cờ). Đã mở ảnh `scripts/bev_viz.py` trong `local/cp5_bev_r1_*` để đối chiếu trực quan cờ đúng & chưa khớp cho đủ 8 luật, ghi tại `ket-qua/script_report.md`.
+
+## Chuẩn bị CP06 — Phân tích điểm yếu, mục tiêu vòng 2 và đề xuất đổi quy tắc (2026-12-10 · 12:00 UTC+7)
+
+- Đã chạy `scripts/audit_report.py ket-qua/audit_log_r1.csv --schedule ket-qua/schedule.csv --out ket-qua/audit_report_r1.json`: tổng hợp `74` lỗi nguồn tác giả `T` (`L1: 23, L2: 11, L3: 9, L4: 14, L5: 17`) và `182` lỗi `PL+T` tồn sau `K1` (`L1: 38, L2: 47, L3: 39, L4: 27, L5: 31`, cùng `33` ca `nguon_loi=K1`).
+- Đã lập `ket-qua/member_report_v0.md` gồm Bảng 1, Bảng 2, điểm yếu có số từng thành viên, hành động vòng 2 và chỉ số chốt trước vòng 2 (`mật độ lỗi T / 10 hộp`: `2A202603050: 1,411 -> <= 0,300`; `2A202603166: 0,701 -> <= 0,200`; `2A202603171: 0,643 -> <= 0,200`; `2A202603190: 1,094 -> <= 0,250`; `2A202603199: 1,189 -> <= 0,250`).
+- Đã lập `ket-qua/cr_form.csv` với 4 đề xuất có bằng chứng (`ĐX-01`..`ĐX-04`), giữ nguyên trạng thái thực `cho_duyet`; lập bản dự thảo `ket-qua/guideline_v1.md` giữ nguyên tiêu chí `v0` cho tới khi Coach duyệt chính thức (`da_duyet`).
+- Đã đối chiếu `ket-qua/schedule_r2.csv` khớp `schedule.csv` và `TEAM.md` (giữ `T` và 6 frame mỗi phần, đổi chỗ `K1`/`K2`).
+
+## CP07 — Vòng 2 (`T -> K1 -> K2`) và cổng QC `checks.py` (2026-12-10 · 12:15 UTC+7)
+
+- Được Coach cho phép dùng AI hỗ trợ kiểm chéo và chỉnh nhãn; bắt đầu từ tập `r1_L1..L5_K2.csv` (`537` hộp, `163` cờ `checks.py` trong `<= 50 m`) theo đúng `ket-qua/schedule_r2.csv` (giữ nguyên bộ tiêu chí `v0` trong dự thảo `guideline_v1.md` vì 4 đề xuất `ĐX-01..ĐX-04` vẫn đang `cho_duyet`).
+- Thực hiện đủ 3 lượt `T -> K1 -> K2` trên CVAT cho đủ 5 phần `L1..L5` (`tasks/57..61`) kèm cổng QC `ket-qua/checks.py` trước mỗi lần bàn giao; xuất đủ `15` snapshot `ket-qua/snapshots/r2_L1..L5_{T,K1,K2}.csv` (tổng toàn chuỗi hiện đủ **`35` snapshot = `7/L`** gồm `r0` + vòng 1 + vòng 2):
+  - Tổng hộp `v1` (`r2_L1..L5_K2.csv`): **`532`** cuboid (`L1: 124, L2: 101, L3: 103, L4: 98, L5: 106`; phân lớp `Car=404, Cyclist=81, Pedestrian=22, Truck=17, Bus=8`).
+  - Diễn biến cờ QC `checks.py` (`<= 50 m`): vào vòng 2 `163` -> sau `T`: `143` -> sau `K1`: `92` -> sau `K2` (`v1`): **`81`** (`L1: 19, L2: 14, L3: 12, L4: 22, L5: 14`; `0` cờ `E1/R_HUONG`, `0` cờ `E8/R_KHUAT`, `0` cờ `R_SIZE`; `81` cờ giữ lại là vùng biên `E2/R_DAY=35, E7/R_TAM=20, E6/R_MA_CANH_QUAN=18, E6/R_PTS=6, E3/R_KICHTHUOC_B43=2` đã kiểm đối chiếu BEV + 7 camera).
+- Ghi nhật ký kiểm chéo thật tại `ket-qua/audit_log_r2.csv`: **`74`** dòng (`58` lượt 2, `16` lượt 3; nguồn `PL=55, T=17, K1=2`; `co_bi_script_co: co=62, khong=12`; đủ cột và bằng chứng).
+- Chạy `scripts/script_eval.py` (`round=2`) -> `ket-qua/script_eval_r2.json` & `ket-qua/flags_eval_r2.csv` (`audit_so_duoc=74, audit_ngoai_mau={}, co=233, khop=62, recall=0,838, precision_toi_thieu=0,266`; `recall=1,0` ở `E2, E3, E8`, `0,556` ở `E7`, `E6=null`) và `scripts/audit_report.py` -> `ket-qua/audit_report_r2.json` (`17` lỗi `nguon_loi=T`, `14` lỗi `PL+T` tồn sau `K1`).
+- Lập `ket-qua/member_report_v1.md` so trước/sau cùng đơn vị `lỗi T / 10 hộp` tại `_T`: toàn nhóm giảm từ `1,012` (`74/731`) xuống `0,320` (`17/532`); từng thành viên: Linh `1,411 -> 0,565` (`0,762`), Thái `0,701 -> 0,297` (`0,806`), Quân `0,643 -> 0,485` (`0,355`), Đăng `1,094 -> 0,000` (`1,000`), Hưng `1,189 -> 0,189` (`1,000`); trung bình đạt **`0,785`** (`5,49 / 7,00` điểm).
+
+## CP08 — Nghiệm thu QC 5 và quyết định lô `v1` (2026-12-10 · 12:35 UTC+7)
+
+- Khôi phục làm việc trên nhánh `CQL` từ mốc `27ee251` (bảo toàn toàn bộ `35` snapshot và không push lên GitHub/nhánh `main`); khóa bộ `v1` trước QC 5 bằng mã `SHA-256` cho `7` tệp (`r2_L1..L5_K2.csv`, `schedule_r2.csv`, `guideline_v1.md`) trong `ket-qua/decision.md` (`532` hộp toàn bộ, gồm `531` hộp trong `<= 50 m`).
+- Chạy lấy mẫu phân tầng có ghi `SEED=42` (`local/run_cp8_qc5_prep.py`) và kiểm tra trực quan toàn bộ `60` cuboid mẫu (ảnh cắt camera + BEV/Side trên `local/qc5_review/qc5_box_sheet_01..10.jpg` + zoom `1:1`) trong `ket-qua/qc5.csv`:
+  - Độ phủ: `60` cuboid duy nhất (`12` mỗi `L`, `18` hộp ở `5` frame khó, `3` `Truck/Bus`, `25` hộp `>30–50 m`, không nhân bản dòng).
+  - Kết quả kiểm thật: `50` đạt, **`1` lỗi nặng** (`QC-05` tại `L1 s01f52 #6604`: `E4` nặng `Pedestrian ↔ Cyclist`), **`6` lỗi chính (`10,0% > 5,0%`)** (`QC-23 #6942 E6`, `QC-25 #6969 E2`, `QC-41 #7212 E6`, `QC-47 #7265 E4`, `QC-48 #7267 E6`, `QC-60 #7430 E6`), **`1` lỗi nhẹ** (`QC-45 #7249 E8`), và **`2` ca chờ phân xử (`ambiguous_pending=yes`)** trên vỉa hè nâng cao chờ `ĐX-01` (`QC-40 #7203`, `QC-49 #7292`).
+- Chốt trước danh sách **`6` frame thưa hộp / thưa điểm LiDAR** (`L1: s02f46, s04f23`; `L2: s02f50`; `L3: s04f46`; `L4: s01f33`; `L5: s05f56`), quét đủ `6/6` frame qua 7 camera + cụm LiDAR và ghi tại `ket-qua/qc5-frames.csv`: phát hiện `5` frame sạch và **`1` frame có `E5`** (`L1 s04f23`: **`1` `E5` nặng** SUV ở `26,36 m <= 30 m` và **`1` `E5` chính** sedan trắng ở `39,54 m`).
+- Lập biên bản `ket-qua/decision.md` theo đúng thứ tự luật mục 8.5 & `docs/qc5.html`: chốt quyết định **`Rework`** (`1` lỗi nặng trong mẫu + `1` `E5` nặng khi quét + `6/60 = 10,0%` lỗi chính; Wilson 95% CI: `4,7–20,1%`), giữ nguyên tập `v1` đã khóa để đối chiếu Gold ở `CP09`. Kiểm tra `python -m labkit --out-dir ket-qua --checkpoint qc` **Đạt**.
+
+Chưa hoàn thành duyệt CR bởi Coach (`da_duyet`), đối chiếu `gold_team` / `gold_report.md` (`CP09`) và `present.pdf` / Exit ticket / nộp bài (`CP10`).
