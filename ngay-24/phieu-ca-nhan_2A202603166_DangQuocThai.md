@@ -19,3 +19,18 @@
 Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
 
 Tôi phân biệt rõ ba nhóm thay đổi: quay hộp, hạ nguyên hộp, nới cạnh hoặc dời cả hộp theo vị trí tâm. Với ảnh Hội An tôi ban đầu cần dừng ở quyết định “Pedestrian” chỉ sau khi xác nhận người áo tím đang đứng dắt xe chứ chưa ngồi điều khiển; còn phân vân là nếu có góc khác có thể nhìn rõ tư thế và chân hơn.
+
+## Kết quả cuối - 11/12/2026
+
+| Chỉ số phần L2 | Kết quả |
+| --- | --- |
+| Prelabel r0 / r1 K2 / r2 K2 | 208 / 157 / 157 hộp |
+| Manual v4 / trong 50 m | 72 / 71 hộp |
+| E3 nguồn T vòng 1 /10 hộp T | 4/157×10 = 0.2548 |
+| Mục tiêu E3 đề xuất trước r2 /10 hộp | ≤0.1274 |
+| E3 r2 tương đương / mức đạt mục tiêu | null / chưa đo |
+| Tổng nhóm / trong 50 m | 407 hộp / 30 frame; 405 hộp trong 50 m |
+| Mẫu QC / frame khó / quét E5 | 60 hộp (12/L, seed 42) / 15 hộp / 5 frame |
+| Verdict cuối | **Release theo xác nhận Nguyễn Hải Đăng** |
+
+Nguồn: [số liệu cuối](../ket-qua/final_lab_summary.json), [mẫu QC](../ket-qua/manual_v4_qc_freeze.json), [quyết định](../ket-qua/decision.md).

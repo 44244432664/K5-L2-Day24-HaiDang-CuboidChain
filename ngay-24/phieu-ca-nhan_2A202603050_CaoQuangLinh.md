@@ -18,3 +18,18 @@ Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chi�
 
 - **Đối chiếu trực tiếp vai trò cá nhân (`2A202603050`) theo số liệu thực trên nhánh `main`:** ở phần việc `L1` (vai `T`), từ **`194`** hộp `r0_L1.csv` còn **`163`** hộp ở `r1_L1_K2.csv` (`prelabel.py cost`: `kept=109, edited=34, deleted=51, added=20`, `chi_phi_sua = 52,3`, `tiet_kiem = 0,679`) và giữ nguyên **`163`** hộp ở `r2_L1_K2.csv` (`v1` toàn lô tăng `731 -> 732` nhờ bổ sung `1` `Bus` `E5` ở `L4 s05f42` tại `20,77 m` ở lượt `K1` vòng 2 gắn với vai `2A202603050`, trong đó `731` hộp thuộc `<= 50 m`). Trong `431` dòng `audit_log_r1.csv`, `L1` có **`108`** dòng (`103` lượt 2, `5` lượt 3; nguồn `PL=91`, `T=17`; gồm `56 E8, 28 E3, 19 E7, 4 E1, 1 E4`), với điểm yếu chính của tác giả `T` là `E3` (`11/17` lỗi `T` = `0,6748` lỗi/10 hộp tại `v0`, mục tiêu đề xuất `<= 0,3374`); đồng thời mã `2A202603050` gắn với **`85`** dòng kiểm ở vòng 1 (`82` dòng lượt 2 ở `L5` gồm `47 E8, 18 E7, 17 E3` còn lọt `2 E1`, và `3` dòng `E1` lượt 3 ở `L4`) cùng `1` dòng bổ sung `Bus` ở vòng 2.
 - **Điều thay đổi và điểm còn phân vân khi phụ trách Guideline (`CR-01..CR-03`) & QC:** qua `script_report.md` (vòng 1 khớp `76/431 = 17,63%`, gồm các ca ở `L1` như `s01f52 #6604` `E3/R_SIZE`, `s01f01 #6572` `E7/R_CENTER`; vòng 2 sinh `1.259` cờ với `recall = null`) và tình trạng thực tế của nhóm (`CR-01..CR-03` trong `cr_form.csv` đều đang `cho_duyet` nên `guideline_v1.md` giữ nguyên quy tắc `v0`; `member_report_v1.md` để `null` mục tiêu vòng 2; `gold_report.md` để `null/chưa đo` vì Coach không cấp Gold), tôi bỏ thói quen coi `R_AXIS`/cờ script hay hỗ trợ lớp `camera_second_opinion` (`150/400`) là đủ xác nhận đúng hình học, thay vào đó ưu tiên chốt đủ bằng chứng camera + nền hai phía trước khi sửa đáy hoặc đảo đầu. Phần còn phân vân lớn nhất là `60/60` hộp ở `qc5.csv` (`12/L`, `SEED=42`, `13` hộp frame khó) và `5/5` frame trong `qc5-frames.csv` (`s04f23, s04f38, s04f46, s05f42, s05f07`) đều đang ở trạng thái **`cho_phan_xu` (`ambiguous_pending=yes`)** chưa kiểm xác minh bởi người kiểm độc lập, nên quyết định thực tế của lô trong `decision.md` bắt buộc giữ **`HOLD`** thay vì vội kết luận `Release` hay `Rework`.
+
+## Kết quả cuối - 11/12/2026
+
+| Chỉ số phần L1 | Kết quả |
+| --- | --- |
+| Prelabel r0 / r1 K2 / r2 K2 | 194 / 163 / 163 hộp |
+| Manual v4 / trong 50 m | 92 / 91 hộp |
+| E3 nguồn T vòng 1 /10 hộp T | 11/163×10 = 0.6748 |
+| Mục tiêu E3 đề xuất trước r2 /10 hộp | ≤0.3374 |
+| E3 r2 tương đương / mức đạt mục tiêu | null / chưa đo |
+| Tổng nhóm / trong 50 m | 407 hộp / 30 frame; 405 hộp trong 50 m |
+| Mẫu QC / frame khó / quét E5 | 60 hộp (12/L, seed 42) / 15 hộp / 5 frame |
+| Verdict cuối | **Release theo xác nhận Nguyễn Hải Đăng** |
+
+Nguồn: [số liệu cuối](../ket-qua/final_lab_summary.json), [mẫu QC](../ket-qua/manual_v4_qc_freeze.json), [quyết định](../ket-qua/decision.md).
