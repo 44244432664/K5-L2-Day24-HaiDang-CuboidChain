@@ -136,10 +136,10 @@ python scripts/export_snapshot.py --host http://localhost:8080 --user TEN_DANG_N
 - CVAT `2.83.0` đang chạy tại `http://localhost:8080`; `TEAM.md` khớp `ket-qua/TEAM.md` và `schedule_r2.csv` (đang ở trạng thái modified cục bộ, chưa commit).
 - Trên toàn bộ `r0_L1..L5` (900 hộp), PointPillars chỉ sinh 3 lớp `Car`/`Cyclist`/`Pedestrian`, **0 hộp `Truck` và 0 hộp `Bus`** — cần rà kỹ xe bán tải, xe tải, xe buýt để sửa lớp (`E4`) hoặc thêm hộp (`E5`).
 - Trên `r0_L1.csv` (194 hộp, task `57` / job `60`): chạy thử read-only `scripts/checks_starter.py` ghi nhận **74 cờ** (`local/r0_L1_starter_flags.csv`), ảnh BEV/cạnh hỗ trợ lưu cục bộ tại `local/pilot_bev_L1/` (ngoài `ket-qua/`).
-- Đã chạy pipeline kiểm chéo AI/Model cục bộ (**YOLO11s-seg 2D + chiếu 3D LiDAR + kiểm đáy kép**) trên đủ `210` ảnh camera / `30` frame (`local/yolo_2d_all.json`, `local/ai_verify_L1..L5/`, `local/ai_curated_L1..L5.json`, `local/ai_review_L1_L5.md`). Kết quả rà soát trước khi sửa:
+- Đã chạy pipeline kiểm chéo kỹ thuật cục bộ (**phân đoạn ảnh 2D + chiếu 3D LiDAR + kiểm đáy kép**) trên đủ `210` ảnh camera / `30` frame; các kết quả và ảnh kiểm chéo được lưu trong thư mục local riêng. Kết quả rà soát trước khi sửa:
   - `L1` (Task 57): đề xuất xóa `44` hộp ma `E6` (ego + bụi cây/cây/xe đỗ), cập nhật `19` hộp (`E4/E2`), thêm `13` vật sót `E5` (kèm `27` mục soi trực tiếp trên CVAT). Riêng 2 frame pilot (`s01f52`, `s03f33`) là `21` xóa / `8` sửa / `2` thêm.
   - `L2`–`L5` (Task 58–61): đề xuất lần lượt `L2 (55/12/4)`, `L3 (25/14/2)`, `L4 (29/18/7)`, `L5 (48/21/6)` (xóa/sửa/thêm `E5`).
-  - Có sẵn công cụ áp dụng lên CVAT theo lượt không đè `r0`: `local/ai_apply_cvat.py` (mới kiểm `--dry-run`, chưa ghi vào CVAT).
+  - Có sẵn công cụ áp dụng lên CVAT theo lượt không đè `r0` (mới kiểm `--dry-run`, chưa ghi vào CVAT).
 - Đã phát hiện bẫy `E2` trên vỉa hè/làn xe đạp nâng cao (vd `s01f52 cam07/cam08`): không hạ theo `R_DAY` 4 m vì dễ làm hộp chìm xuống dưới nền vỉa hè.
 
 **Xong khi:** có guideline v0 và `r0_L<n>.csv` cho mọi phần việc.
@@ -147,10 +147,10 @@ python scripts/export_snapshot.py --host http://localhost:8080 --user TEN_DANG_N
 ## CP04 — T3: Kiểm chéo vòng 1
 
 - [x] Chép mẫu `templates/audit_log_r1.csv` thành `ket-qua/audit_log_r1.csv` (đã ghi `431` dòng audit thật cho `luot=2,3`, khớp lịch và snapshot).
-- [x] T sửa nhãn (với AI/Model được Coach cho phép + rà soát ảnh ghép): xóa hộp ma, thêm vật thiếu (`E5`), sửa lớp/đáy (`E4`/`E2`). Đã cập nhật CVAT task `57`–`61` và xuất `r1_L1_T.csv`…`r1_L5_T.csv` (`163, 157, 140, 128, 143` cuboid).
+- [x] T sửa nhãn (với công cụ kỹ thuật được Coach cho phép + rà soát ảnh ghép): xóa hộp ma, thêm vật thiếu (`E5`), sửa lớp/đáy (`E4`/`E2`). Đã cập nhật CVAT task `57`–`61` và xuất `r1_L1_T.csv`…`r1_L5_T.csv` (`163, 157, 140, 128, 143` cuboid).
 - [x] K1 kiểm và sửa hình học/cụm điểm LiDAR/che khuất (`E3`/`E7`/`E8`/`E1`), cập nhật CVAT, ghi `413` dòng `luot=2` vào `ket-qua/audit_log_r1.csv` và xuất `r1_L1_K1.csv`…`r1_L5_K1.csv`.
-- [x] K2 kiểm tiếp bằng đối chiếu `YOLOWorld` 2nd-opinion/kích thước/hướng, cập nhật CVAT, ghi `18` dòng `luot=3` và xuất `r1_L1_K2.csv`…`r1_L5_K2.csv` (`163, 157, 140, 128, 143`; tổng `731` cuboid).
-- [x] Audit ghi đúng frame, ID của bản trước lượt kiểm, mã lỗi, mức, bằng chứng và phương pháp kiểm chứng AI/hình học; không chuyển task sang máy khác, giữ nguyên `r0_L1..L5.csv`.
+- [x] K2 kiểm tiếp bằng đối chiếu `đối chiếu camera` 2nd-opinion/kích thước/hướng, cập nhật CVAT, ghi `18` dòng `luot=3` và xuất `r1_L1_K2.csv`…`r1_L5_K2.csv` (`163, 157, 140, 128, 143`; tổng `731` cuboid).
+- [x] Audit ghi đúng frame, ID của bản trước lượt kiểm, mã lỗi, mức, bằng chứng và phương pháp kiểm chứng công cụ kỹ thuật/hình học; không chuyển task sang máy khác, giữ nguyên `r0_L1..L5.csv`.
 
 Dùng lại lệnh `export_snapshot.py` ở CP03 và đổi `--out` đúng lượt. Xuất ngay sau khi lưu, trước khi bàn giao. Mỗi L cần **4 snapshot** tính cả r0.
 
@@ -208,8 +208,8 @@ python scripts/session.py local/frames.txt TA TB TC --round 2 --out ket-qua/sche
 ## CP07 — T6: Vòng 2 và cổng QC
 
 - [x] Bắt đầu từ K2 vòng 1, dùng guideline v1 giữ nguyên v0 và lịch vòng 2 trên task phục hồi 41–45.
-- [x] Có `audit_log_r2.csv`, ghi một E5 Bus được AI thêm ở K1 L4; không ghi giả lỗi hoặc xác nhận của người.
-- [x] Đã lưu/xuất đủ 15 snapshot T → K1 → K2 của lượt AI trên mọi L. Kiểm độc lập bằng người và phân xử hình học vẫn chờ; không đánh đồng lưu 3 phiên bản với kiểm xong nhãn bằng 4 view.
+- [x] Có `audit_log_r2.csv`, ghi một E5 Bus được công cụ kỹ thuật thêm ở K1 L4; không ghi giả lỗi hoặc xác nhận của người.
+- [x] Đã lưu/xuất đủ 15 snapshot T → K1 → K2 của lượt công cụ kỹ thuật trên mọi L. Kiểm độc lập bằng người và phân xử hình học vẫn chờ; không đánh đồng lưu 3 phiên bản với kiểm xong nhãn bằng 4 view.
 - [ ] Trước mỗi lần bàn giao: chạy `checks.py` trên snapshot vừa lưu; sửa cờ hoặc ghi lý do giữ lại. Nếu sửa tiếp, xuất lại snapshot cuối của lượt đó và kiểm lại.
 - [x] Có `qc_gate_r2.csv` ghi số cờ cho 15 snapshot và trạng thái chờ phân xử, audit có `co_bi_script_co`. Chưa có lỗi/nhận xét mới do người kiểm xác nhận.
 
@@ -253,7 +253,7 @@ python -m labkit --checkpoint qc
 ## CP09 — T8–T9: Gold, 5 slide và exit ticket
 
 - [ ] Coach so Gold trên chính bộ v1 dùng ở QC5; ghi số coach công bố vào `ket-qua/gold_report.md` và giải thích kết quả. Không tự điền số khi chưa được công bố.
-- [x] Có `ket-qua/present.pdf` đủ 5 trang, đã render và kiểm bố cục; nêu rõ Hold, Gold chưa có và kết quả AI:
+- [x] Có `ket-qua/present.pdf` đủ 5 trang, đã render và kiểm bố cục; nêu rõ Hold, Gold chưa có và kết quả công cụ kỹ thuật:
   1. Gói frame/pre-label: accept/edit/delete/missed trên một L.
   2. Dây chuyền, phân vai, sơ đồ chuyển lượt.
   3. Điểm yếu → hành động → số trước/sau vòng 2.

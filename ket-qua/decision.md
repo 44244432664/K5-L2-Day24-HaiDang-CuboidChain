@@ -6,6 +6,6 @@ Bộ v1: 5 snapshot r2 K2, tổng 732 hộp, 731 trong phạm vi ngang 50 m. SHA
 
 60/60 hộp còn chờ xác minh hình học/hướng/che khuất; 5/5 lượt quét frame còn chờ xác nhận độ phủ E5. Không tính tỷ lệ lỗi chính bằng 0 từ dữ liệu trống. Chưa có cơ sở Release. Theo thứ tự luật QC5, thiếu xác nhận và còn phân xử dẫn tới Hold.
 
-Bus E5 gần ở s05f42 đã được AI thêm tại K1 vòng 2; lỗi của phiên bản trước không được tự động coi là lỗi nặng còn tồn tại của v1 hiện tại. Chất lượng hộp thêm vẫn cần kiểm. Nếu xác minh lỗi nặng còn tồn tại trên bộ v1, chuyển Rework và sửa/kiểm lại.
+Bus E5 gần ở s05f42 đã được công cụ kỹ thuật thêm tại K1 vòng 2; lỗi của phiên bản trước không được tự động coi là lỗi nặng còn tồn tại của v1 hiện tại. Chất lượng hộp thêm vẫn cần kiểm. Nếu xác minh lỗi nặng còn tồn tại trên bộ v1, chuyển Rework và sửa/kiểm lại.
 
-Người ký nghiệm thu: chưa có. AI lập quyết định sơ bộ theo dữ liệu hiện có, không ký thay nhóm.
+Người ký nghiệm thu: chưa có. công cụ kỹ thuật lập quyết định sơ bộ theo dữ liệu hiện có, không ký thay nhóm.

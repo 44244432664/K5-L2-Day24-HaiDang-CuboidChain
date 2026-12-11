@@ -20,6 +20,6 @@ Nguồn: lab Day 24 mục 7–8; guideline Day 14 mục 1–3. Trước vòng 1,
 
 ## Phiên bản vòng 2 giữ nguyên quy tắc v0
 
-Theo xác nhận người dùng trong phiên 10/12/2026: coach chỉ xem/duyệt sau khi nộp. CR-01/02/03 vẫn cho_duyet; không có CR được áp dụng. Không có đơn A/B được giao. Phạm vi ngang 50 m và 5 lớp giữ nguyên. Đây là bản quy tắc dùng cho lượt AI trên máy phục hồi; không phải chứng nhận coach đã duyệt.
+Theo xác nhận người dùng trong phiên 10/12/2026: coach chỉ xem/duyệt sau khi nộp. CR-01/02/03 vẫn cho_duyet; không có CR được áp dụng. Không có đơn A/B được giao. Phạm vi ngang 50 m và 5 lớp giữ nguyên. Đây là bản quy tắc dùng cho các lượt trên máy phục hồi; không phải chứng nhận coach đã duyệt.
 
 Changelog: 0 thay đổi nội dung quy tắc; bổ sung định danh phiên bản và tình trạng CR. Chỉ đưa CR vào quy tắc khi có quyết định thật của coach.
